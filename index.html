@@ -18,19 +18,18 @@
         mermaid.initialize({ startOnLoad: false, theme: 'neutral' });
     </script>
 
-    <!-- Fontes: Plus Jakarta Sans (Títulos Executivos), Inter (Leitura) e Fira Code (Código) -->
+    <!-- Fontes: Plus Jakarta Sans, Inter e Fira Code -->
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     
     <style>
         body { 
             font-family: 'Inter', sans-serif; 
-            background-color: #FAF9F5; /* Off-white quente sofisticado */
+            background-color: #FAF9F5;
             color: #1E293B;
         }
-        h1, h2, h3, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
         code, pre { font-family: 'Fira Code', monospace; }
         
-        /* Animação suave do Modal */
         @keyframes modalFadeIn {
             from { opacity: 0; transform: translateY(12px) scale(0.99); }
             to { opacity: 1; transform: translateY(0) scale(1); }
@@ -38,35 +37,33 @@
         .modal-animate { animation: modalFadeIn 0.22s ease-out forwards; }
     </style>
 </head>
-<body class="antialiased selection:bg-emerald-900 selection:text-white">
+<body class="antialiased selection:bg-emerald-950 selection:text-white">
 
     <!-- ========================================================= -->
     <!-- BARRA DE NAVEGAÇÃO SUPERIOR                               -->
     <!-- ========================================================= -->
-    <header class="bg-[#FAF9F5]/90 backdrop-blur-md border-b border-stone-200/80 sticky top-0 z-40">
+    <header class="bg-[#FAF9F5]/95 backdrop-blur-md border-b border-stone-200/80 sticky top-0 z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap justify-between items-center gap-4">
-            <!-- Identidade -->
             <a href="#" class="flex items-center space-x-3 group">
-                <div class="w-9 h-9 rounded-lg bg-emerald-950 text-amber-400 flex items-center justify-center font-display font-bold text-sm shadow-sm group-hover:bg-emerald-900 transition">
+                <div class="w-9 h-9 rounded-lg bg-emerald-950 text-amber-400 flex items-center justify-center font-display font-bold text-sm shadow-xs group-hover:bg-emerald-900 transition">
                     TB
                 </div>
                 <div>
                     <span class="font-display font-bold text-base text-emerald-950 block leading-tight">Thayna Brassioli</span>
-                    <span class="text-[11px] text-stone-500 font-medium">Engenharia de Processos Financeiros & Automações</span>
+                    <span class="text-[11px] text-stone-500 font-medium">Arquitetura de Processos Financeiros, Cobrança & IA</span>
                 </div>
             </a>
 
-            <!-- Links de Seção -->
             <nav class="hidden lg:flex items-center space-x-7 text-xs font-semibold text-stone-600">
-                <a href="#visao-geral" class="hover:text-emerald-900 transition">Visão Geral</a>
-                <a href="#projetos-destaque" class="hover:text-emerald-900 transition">Estudos de Caso</a>
-                <a href="#ecossistema" class="hover:text-emerald-900 transition">Ecossistema (7)</a>
+                <a href="#visao-geral" class="hover:text-emerald-900 transition">Impacto & Escala</a>
+                <a href="#diferencial" class="hover:text-emerald-900 transition">Metodologia & Arquitetura</a>
+                <a href="#projetos-destaque" class="hover:text-emerald-900 transition">Estudos de Caso (7)</a>
             </nav>
 
-            <!-- Botões de Contato Direto -->
+            <!-- Contatos Diretos -->
             <div class="flex items-center space-x-2">
                 <a href="https://www.linkedin.com/in/thaynabra/" target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-1.5 bg-emerald-950 hover:bg-emerald-900 text-white text-xs font-medium px-3 py-2 rounded-lg transition shadow-sm">
+                   class="inline-flex items-center gap-1.5 bg-emerald-950 hover:bg-emerald-900 text-white text-xs font-medium px-3 py-2 rounded-lg transition shadow-xs">
                     <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
                     <span>LinkedIn</span>
                 </a>
@@ -85,44 +82,81 @@
     <!-- ========================================================= -->
     <!-- HERO EXECUTIVO & INDICADORES DE PROSPERIDADE              -->
     <!-- ========================================================= -->
-    <section id="visao-geral" class="pt-12 pb-10">
+    <section id="visao-geral" class="pt-12 pb-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl">
+            <div class="max-w-4xl">
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-800 text-[11px] font-bold uppercase tracking-wider mb-4">
-                    <span>✦</span> Portfólio Técnico-Executivo • Finanças, Cobrança & Governança
+                    <span>✦</span> Finanças • Cobrança • Governança de Dados & Automação Assistida por IA
                 </div>
                 <h1 class="text-3xl sm:text-5xl font-extrabold text-emerald-950 tracking-tight leading-[1.15]">
-                    Eficiência Operacional, Governança de BPO e Controle via Automação
+                    Transformando Furos Operacionais em Blindagem de Caixa e Escala
                 </h1>
                 <p class="text-stone-600 text-base sm:text-lg mt-4 leading-relaxed">
-                    Soluções desenvolvidas em <strong>Google Apps Script</strong>, criptografia de dados (LGPD) e motores de auditoria financeira para proteção de caixa, glosa de cobranças indevidas e ganho de escala operacional.
+                    Mapeamento minucioso de regras de negócio e desenvolvimento ágil de motores de auditoria financeira. Soluções desenhadas para proteger recebíveis de alto volume, eliminar pagamentos duplicados em BPOs e erradicar conferências manuais.
                 </p>
             </div>
 
-            <!-- Grid de 4 KPIs de Impacto (Paleta Esmeralda & Âmbar) -->
+            <!-- Grid de 4 KPIs de Escala & Impacto Real -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
                 <div class="bg-white border border-stone-200/90 rounded-2xl p-5 shadow-xs hover:border-emerald-700/40 transition">
-                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Soluções Mapeadas</p>
-                    <p class="text-3xl font-display font-extrabold text-emerald-950 mt-1.5">7 Sistemas</p>
-                    <p class="text-xs text-emerald-800 font-medium mt-1.5">Tesouraria, Auditoria BPO & Dados</p>
+                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Conciliação Pix Auditada</p>
+                    <p class="text-2xl sm:text-3xl font-display font-extrabold text-emerald-950 mt-1.5">R$ 1M – 1,5M</p>
+                    <p class="text-xs text-emerald-800 font-medium mt-1.5">Movimentação mensal protegida D+0</p>
                 </div>
 
                 <div class="bg-white border border-stone-200/90 rounded-2xl p-5 shadow-xs hover:border-amber-600/40 transition">
-                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Proteção de Caixa (Glosas)</p>
-                    <p class="text-3xl font-display font-extrabold text-amber-700 mt-1.5">~34% Evitado</p>
-                    <p class="text-xs text-stone-600 mt-1.5">Bloqueio de comissões indevidas em BPO</p>
+                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Carteira BPO Governada</p>
+                    <p class="text-2xl sm:text-3xl font-display font-extrabold text-amber-700 mt-1.5">~R$ 18 Milhões</p>
+                    <p class="text-xs text-stone-600 mt-1.5">~12k notas fiscais e ~5k CNPJs únicos</p>
                 </div>
 
                 <div class="bg-white border border-stone-200/90 rounded-2xl p-5 shadow-xs hover:border-emerald-700/40 transition">
-                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Tempo Operacional Ganho</p>
-                    <p class="text-3xl font-display font-extrabold text-emerald-800 mt-1.5">~25h / mês</p>
-                    <p class="text-xs text-stone-600 mt-1.5">Eliminação de conferência manual diária</p>
+                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Proteção de Caixa (Glosas)</p>
+                    <p class="text-2xl sm:text-3xl font-display font-extrabold text-emerald-800 mt-1.5">~34% Evitado</p>
+                    <p class="text-xs text-stone-600 mt-1.5">Bloqueio de comissões indevidas/duplicadas</p>
                 </div>
 
                 <div class="bg-white border border-stone-200/90 rounded-2xl p-5 shadow-xs hover:border-amber-600/40 transition">
-                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Custo de Infraestrutura</p>
-                    <p class="text-3xl font-display font-extrabold text-amber-700 mt-1.5">R$ 0,00</p>
-                    <p class="text-xs text-stone-600 mt-1.5">100% nativo Google Workspace + APIs</p>
+                    <p class="text-xs font-semibold text-stone-500 uppercase tracking-wide">Ecossistema & Infra</p>
+                    <p class="text-2xl sm:text-3xl font-display font-extrabold text-amber-700 mt-1.5">7 Soluções • R$ 0</p>
+                    <p class="text-xs text-stone-600 mt-1.5">Arquitetura portátil e replicável</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- POSICIONAMENTO ESTRATÉGICO: PERFIL & REPLICABILIDADE      -->
+    <!-- ========================================================= -->
+    <section id="diferencial" class="py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white border border-stone-200 rounded-2xl p-6 sm:p-8 shadow-xs grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="space-y-3">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-md">
+                        Diferencial de Atuação • Product & Ops Builder
+                    </span>
+                    <h2 class="text-xl sm:text-2xl font-bold text-emerald-950">
+                        Olho Clínico de Negócio + Orquestração de IA
+                    </h2>
+                    <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                        Meu papel vai além da operação tradicional: atuo na <strong>leitura crítica minuciosa dos processos</strong> para identificar brechas que geram prejuízo financeiro, cobrança indevida ao cliente ou retrabalho oculto. Traduzo regras complexas de cobrança e tesouraria em especificações estruturadas para construir, em conjunto com IA, ferramentas robustas em tempo recorde.
+                    </p>
+                </div>
+
+                <div class="bg-[#FAF9F5] border border-stone-200/90 rounded-xl p-5 space-y-3">
+                    <h3 class="text-sm font-bold text-emerald-950 flex items-center gap-2">
+                        <span>🔄</span> Por que Google Workspace & Arquitetura Replicável?
+                    </h3>
+                    <ul class="space-y-2 text-xs text-stone-600 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <span class="text-emerald-700 font-bold">✓</span>
+                            <span><strong>Segurança & Governança Nativa:</strong> Google Sheets + Apps Script oferece controle granular de acesso, trilhas de auditoria, pseudonimização (LGPD) e custo zero de servidor.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-700 font-bold">✓</span>
+                            <span><strong>Lógica Agnóstica e Portátil:</strong> Toda a engenharia de regras foi desenhada de forma modular. Os mesmos motores podem ser replicados em qualquer empresa, integrados a diferentes ERPs ou migrados para Python/SQL/BI conforme a escala exigir.</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -131,32 +165,32 @@
     <!-- ========================================================= -->
     <!-- VITRINE INTERATIVA DE PROJETOS                            -->
     <!-- ========================================================= -->
-    <main id="projetos-destaque" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-12">
+    <main id="projetos-destaque" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
 
         <!-- Barra de Filtros -->
         <div class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-200 pb-4">
             <div>
                 <h2 class="text-xl font-bold text-emerald-950">Estudos de Caso & Soluções</h2>
-                <p class="text-xs text-stone-500 mt-0.5">Clique em qualquer projeto documentado para abrir a arquitetura, gráficos de ROI e código.</p>
+                <p class="text-xs text-stone-500 mt-0.5">Abra cada estudo de caso para ver o bastidor do problema, a tela real anonimizada e o fluxo técnico.</p>
             </div>
 
             <div class="flex flex-wrap gap-2" id="filter-buttons">
-                <button onclick="filtrarProjetos('todos')" data-filter="todos" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-950 text-white transition">
+                <button onclick="filtrarProjetos('todos')" data-filter="todos" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-950 text-white transition cursor-pointer">
                     Todos (7)
                 </button>
-                <button onclick="filtrarProjetos('tesouraria')" data-filter="tesouraria" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition">
+                <button onclick="filtrarProjetos('tesouraria')" data-filter="tesouraria" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition cursor-pointer">
                     Tesouraria & Recebíveis
                 </button>
-                <button onclick="filtrarProjetos('bpo')" data-filter="bpo" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition">
+                <button onclick="filtrarProjetos('bpo')" data-filter="bpo" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition cursor-pointer">
                     Auditoria & Governança BPO
                 </button>
-                <button onclick="filtrarProjetos('dados')" data-filter="dados" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition">
+                <button onclick="filtrarProjetos('dados')" data-filter="dados" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white text-stone-700 border border-stone-200 hover:border-emerald-800 transition cursor-pointer">
                     Engenharia de Dados
                 </button>
             </div>
         </div>
 
-        <!-- GRID DE CARDS (3 EM DESTAQUE + 4 EM DOCUMENTAÇÃO) -->
+        <!-- GRID DE CARDS -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
 
             <!-- CARD 1: CONCILIAÇÃO PIX (DESTAQUE) -->
@@ -164,7 +198,7 @@
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
                         <span class="text-[11px] font-bold text-emerald-900 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-md">
-                            Tesouraria & Recebíveis
+                            Tesouraria • R$ 1M–1,5M/mês
                         </span>
                         <span class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-md">
                             ★ Destaque
@@ -174,11 +208,11 @@
                         1. Auditoria & Conciliação Automatizada Pix
                     </h3>
                     <p class="text-stone-600 text-xs mt-2.5 leading-relaxed">
-                        Motor em Apps Script que cruza extrato bancário e CRM em 3 fases, consolida pagamentos únicos multi-contrato e dispara alertas imediatos de falha de baixa via API.
+                        Blinda o caixa contra baixas fantasmas no CRM sem crédito bancário, elimina inflação de recebíveis em QR Codes multi-nota e tria automaticamente boletos aptos a cancelamento.
                     </p>
                     <div class="mt-4 pt-3 border-t border-stone-100">
-                        <p class="text-sm font-bold text-amber-700">-46% tempo diário • 10,5h/mês ganhas</p>
-                        <p class="text-[11px] text-stone-500 mt-0.5">Meta Fase 2: redução de até 85% na rotina</p>
+                        <p class="text-sm font-bold text-amber-700">-46% tempo diário • Blindagem API</p>
+                        <p class="text-[11px] text-stone-500 mt-0.5">Evita baixa sem dinheiro em conta e cobrança indevida</p>
                     </div>
                 </div>
 
@@ -186,11 +220,11 @@
                     <div class="flex flex-wrap gap-1.5">
                         <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Apps Script</span>
                         <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Sheets</span>
-                        <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Slack Block Kit</span>
+                        <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Slack Bot</span>
                         <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Gmail</span>
                     </div>
                     <button onclick="abrirProjeto('pix')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-950 hover:bg-emerald-900 text-white text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Explorar Estudo de Caso</span>
+                        <span>Explorar Case & Tela do Sistema</span>
                         <span>→</span>
                     </button>
                 </div>
@@ -201,7 +235,7 @@
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
                         <span class="text-[11px] font-bold text-emerald-900 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-md">
-                            Auditoria & Governança BPO
+                            Auditoria BPO • Carteira ~R$ 18M
                         </span>
                         <span class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-md">
                             ★ Destaque
@@ -211,11 +245,11 @@
                         2. Dashboard BPO — Cobrança (P.A. Fixa)
                     </h3>
                     <p class="text-stone-600 text-xs mt-2.5 leading-relaxed">
-                        Validador de horas contratadas vs. login/logout, cálculo de abatimento em nota fiscal, meta diária ajustada por déficit e pseudonimização criptográfica (HMAC-SHA256) na ingestão.
+                        Audita entrega de horas contratadas vs. login/logout, calcula abatimento automático na nota fiscal do parceiro, ajusta metas por déficit e anonimiza ~5k CNPJs na ingestão.
                     </p>
                     <div class="mt-4 pt-3 border-t border-stone-100">
-                        <p class="text-sm font-bold text-amber-700">10 a 15h/mês economizadas + LGPD</p>
-                        <p class="text-[11px] text-stone-500 mt-0.5">Governança contratual de P.A.s (1 a 60 dias)</p>
+                        <p class="text-sm font-bold text-amber-700">10 a 15h/mês ganhas + Glosa P.A.</p>
+                        <p class="text-[11px] text-stone-500 mt-0.5">Governança contratual e compliance LGPD</p>
                     </div>
                 </div>
 
@@ -227,7 +261,7 @@
                         <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Metabase</span>
                     </div>
                     <button onclick="abrirProjeto('bpo_pa')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-950 hover:bg-emerald-900 text-white text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Explorar Estudo de Caso</span>
+                        <span>Explorar Case & Tela do Sistema</span>
                         <span>→</span>
                     </button>
                 </div>
@@ -238,7 +272,7 @@
                 <div>
                     <div class="flex items-center justify-between gap-2 mb-3">
                         <span class="text-[11px] font-bold text-emerald-900 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-md">
-                            Auditoria & Governança BPO
+                            Auditoria BPO • ~12k Notas
                         </span>
                         <span class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-md">
                             ★ Destaque
@@ -248,11 +282,11 @@
                         3. Auditoria de Comissão — BPO Digital (IA)
                     </h3>
                     <p class="text-stone-600 text-xs mt-2.5 leading-relaxed">
-                        Conferência mensal cruzando pagamentos, faturas do parceiro e tabulação no CRM. Recalcula comissão pela régua escalonada, glosa cobranças indevidas e gera PDF automático.
+                        Impede pagamento duplicado de comissão sobre títulos quitados em cartório ou por BPOs concorrentes e valida tabulações de acordo no CRM para evitar cobrança indevida ao cliente.
                     </p>
                     <div class="mt-4 pt-3 border-t border-stone-100">
-                        <p class="text-sm font-bold text-amber-700">~34% de glosa auditada no ciclo</p>
-                        <p class="text-[11px] text-stone-500 mt-0.5">Trava de envio com zero pendências</p>
+                        <p class="text-sm font-bold text-amber-700">~34% glosado • Fim da conferência 1 a 1</p>
+                        <p class="text-[11px] text-stone-500 mt-0.5">Recálculo soberano + trava de fechamento PDF</p>
                     </div>
                 </div>
 
@@ -264,7 +298,7 @@
                         <span class="text-[10px] font-medium bg-stone-100 text-stone-700 px-2 py-0.5 rounded">Gmail</span>
                     </div>
                     <button onclick="abrirProjeto('bpo_digital')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-950 hover:bg-emerald-900 text-white text-xs font-semibold transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Explorar Estudo de Caso</span>
+                        <span>Explorar Case & Tela do Sistema</span>
                         <span>→</span>
                     </button>
                 </div>
@@ -370,9 +404,9 @@
     </main>
 
     <!-- ========================================================= -->
-    <!-- MODAL EXECUTIVO DE ESTUDO DE CASO (VISUALIZAÇÃO DEDICADA) -->
+    <!-- MODAL EXECUTIVO DE ESTUDO DE CASO                         -->
     <!-- ========================================================= -->
-    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-emerald-950/60 backdrop-blur-xs overflow-y-auto p-3 sm:p-6">
+    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-emerald-950/65 backdrop-blur-xs overflow-y-auto p-3 sm:p-6">
         <div class="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl border border-stone-200 overflow-hidden my-4 modal-animate">
             
             <!-- Topo Fixo do Modal -->
@@ -382,10 +416,10 @@
                     <h2 id="modal-title" class="text-lg sm:text-xl font-bold mt-0.5">Título do Projeto</h2>
                 </div>
                 <div class="flex items-center gap-2">
-                    <button onclick="navegarProjeto(-1)" class="px-2.5 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-xs font-medium text-emerald-100 transition cursor-pointer" title="Projeto Anterior">
+                    <button onclick="navegarProjeto(-1)" class="px-2.5 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-xs font-medium text-emerald-100 transition cursor-pointer">
                         ← Anterior
                     </button>
-                    <button onclick="navegarProjeto(1)" class="px-2.5 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-xs font-medium text-emerald-100 transition cursor-pointer" title="Próximo Projeto">
+                    <button onclick="navegarProjeto(1)" class="px-2.5 py-1.5 rounded-lg bg-emerald-900 hover:bg-emerald-800 text-xs font-medium text-emerald-100 transition cursor-pointer">
                         Próximo →
                     </button>
                     <button onclick="fecharModal()" class="ml-2 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-semibold text-white transition cursor-pointer">
@@ -394,16 +428,19 @@
                 </div>
             </div>
 
-            <!-- Abas Internas do Estudo de Caso -->
-            <div class="bg-stone-100 border-b border-stone-200 px-6 flex space-x-6 text-xs font-semibold">
-                <button onclick="mudarAbaModal('visao')" id="tab-btn-visao" class="modal-tab-btn py-3.5 border-b-2 border-emerald-900 text-emerald-950 cursor-pointer">
-                    1. Visão Executiva & ROI
+            <!-- 4 Abas Internas do Estudo de Caso -->
+            <div class="bg-stone-100 border-b border-stone-200 px-6 flex overflow-x-auto space-x-6 text-xs font-semibold">
+                <button onclick="mudarAbaModal('visao')" id="tab-btn-visao" class="modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-emerald-900 text-emerald-950 cursor-pointer">
+                    1. Impacto & Bastidores ("Olho Clínico")
                 </button>
-                <button onclick="mudarAbaModal('arquitetura')" id="tab-btn-arquitetura" class="modal-tab-btn py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
-                    2. Arquitetura & Regras de Negócio
+                <button onclick="mudarAbaModal('tela')" id="tab-btn-tela" class="modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
+                    2. Tela do Sistema (Visual Anonimizado)
                 </button>
-                <button onclick="mudarAbaModal('codigo')" id="tab-btn-codigo" class="modal-tab-btn py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
-                    3. Código & Stack Técnica
+                <button onclick="mudarAbaModal('arquitetura')" id="tab-btn-arquitetura" class="modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
+                    3. Arquitetura & Regras
+                </button>
+                <button onclick="mudarAbaModal('codigo')" id="tab-btn-codigo" class="modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer">
+                    4. Portabilidade & Lógica
                 </button>
             </div>
 
@@ -421,7 +458,7 @@
     <footer class="border-t border-stone-200 bg-white mt-16 py-8">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-500">
             <div>
-                <span class="font-bold text-emerald-950">Thayna Brassioli</span> • Engenharia de Processos Financeiros & Automações
+                <span class="font-bold text-emerald-950">Thayna Brassioli</span> • Arquitetura de Processos Financeiros & Automações
             </div>
             <div class="flex items-center gap-4">
                 <a href="https://www.linkedin.com/in/thaynabra/" target="_blank" class="hover:text-emerald-900 font-medium">LinkedIn</a>
@@ -446,54 +483,120 @@
 
         const projetosData = {
             pix: {
-                categoria: 'Tesouraria & Recebíveis • Em Produção',
+                categoria: 'Tesouraria & Recebíveis • Movimentação R$ 1M a 1,5M/mês',
                 titulo: '1. Auditoria & Conciliação Automatizada Pix',
-                antes: 'Mesmo com integração bancária via API, cada recebimento exigia conferência manual linha a linha (60 a 70 min/dia): localizar crédito no extrato, validar pagador, checar expiração de QR Code e decidir baixa/protesto do boleto original. Falhas silenciosas de baixa na API só eram descobertas tardiamente, além do custo fixo + variável de plataforma terceirizada.',
-                depois: 'Motor de regras em Apps Script que cruza o relatório do CRM com o extrato bancário em 3 fases, consolidando pagamentos únicos multi-contrato e aplicando travas de integridade (decisão humana soberana e proteção contra rebaixamento de títulos pagos). Gera alertas imediatos de falha de API para TI e resumo diário no Slack às 16h.',
                 kpis: [
-                    { label: 'Rotina Diária', valor: '-46%', desc: 'De 65 min para ~35 min (Meta: 8 min)' },
-                    { label: 'Horas Ganhas', valor: '10,5h / mês', desc: 'Economia operacional direta' },
-                    { label: 'Auditoria API', valor: '100% D+0', desc: 'Alerta vermelho imediato para TI' }
+                    { label: 'Volume Auditado', valor: 'R$ 1M – 1,5M', desc: 'Movimentação mensal conferida D+0' },
+                    { label: 'Eficiência Diária', valor: '-46% Tempo', desc: 'De ~65 min para ~35 min (Meta: 8 min)' },
+                    { label: 'Blindagem de Caixa', valor: 'Zero Baixa Fantasma', desc: 'Auditoria cruzada CRM x Banco' }
+                ],
+                dor: 'Com uma movimentação de R$ 1 a 1,5 milhão/mês, a conferência manual linha a linha levava mais de 1 hora diária e deixava a operação vulnerável a falhas silenciosas de integração. Além disso, o analista precisava abrir boleto por boleto após o pagamento para descobrir se o atraso permitia cancelamento ou se já estava em cartório.',
+                solucao: 'Motor de regras em Apps Script que cruza extrato bancário e relatório do CRM em 3 fases, consolidando pagamentos multi-contrato, isolando divergências de API para acionamento imediato da TI e indicando exatamente quais boletos originais (até 15 dias de atraso) devem ser cancelados.',
+                olhoClinico: [
+                    {
+                        titulo: '🚨 Descoberta da "Baixa Fantasma" e Risco de Cobrança Indevida',
+                        texto: 'Identifiquei dois furos críticos na API: títulos marcados como "Pagos" no CRM sem o dinheiro ter entrado na conta da empresa (prejuízo direto de caixa) e o inverso — dinheiro na conta sem baixa no CRM, o que gerava cobrança indevida de clientes já quitados. Criei travas bidirecionais que isolam ambos os cenários no mesmo dia.'
+                    },
+                    {
+                        titulo: '🧾 Correção da Inflação de Recebíveis em QR Code Único',
+                        texto: 'Quando um cliente agrupava várias notas fiscais em um único QR Code Pix, o relatório antigo replicava o valor total pago em cada nota, inflando artificialmente os recebíveis. Desenhei a lógica que reconhece o pagamento agrupado, aloca o valor real em uma única linha e zera as demais.'
+                    },
+                    {
+                        titulo: '🎯 Triagem Cirúrgica de Cancelamento (Regra dos 15 Dias)',
+                        texto: 'Antes, precisávamos entrar em todas as notas pagas para checar se o boleto original ainda precisava ser cancelado. Hoje, o robô calcula o atraso exato e aponta apenas os clientes dentro da janela de até 15 dias que exigem cancelamento manual.'
+                    }
                 ],
                 chartConfig: {
                     titulo: 'Evolução do Tempo Operacional (min/dia)',
-                    subtitulo: '75% do tempo atual (cancelamento de boletos) já está em automação na Fase 2.',
+                    subtitulo: 'O tempo restante atual (cancelamento de boletos até 15d) já está em automação na Fase 2.',
                     labels: ['Antes (Manual)', 'Hoje (Robô Fase 1)', 'Meta (Fase 2 Auto)'],
                     datasets: [{
                         label: 'Minutos por Dia',
                         data: [65, 35, 8],
                         backgroundColor: ['#e11d48', '#059669', '#b45309'],
                         borderRadius: 6,
-                        barThickness: 38
+                        barThickness: 40
                     }]
                 },
-                mockupHtml: `
-                    <div class="border border-stone-200 rounded-xl overflow-hidden">
-                        <div class="bg-emerald-950 text-white px-4 py-2 text-xs font-semibold flex justify-between">
-                            <span>📊 Prévia do Dashboard de Liquidação Pix (Dados Ilustrativos)</span>
-                            <span class="text-amber-400">Tolerância: 4 dias</span>
+                telaHtml: `
+                    <div class="border border-stone-300 rounded-xl overflow-hidden shadow-sm bg-white">
+                        <!-- Barra Superior Estilo Google Sheets -->
+                        <div class="bg-[#3b0d11] text-white px-5 py-3.5 flex flex-wrap justify-between items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-base">Dashboard de Liquidação Pix — [BANCO_PARCEIRO]</h4>
+                                <p class="text-[11px] text-stone-300">Visão Consolidada & Mês Vigente • Tolerância Pix: 4 dias • Dados Ilustrativos</p>
+                            </div>
+                            <span class="bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-semibold px-3 py-1 rounded-full">
+                                ● Motor Ativo (D+0)
+                            </span>
                         </div>
-                        <div class="p-4 bg-stone-50 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Total Emitido</p>
-                                <p class="text-base font-bold text-stone-900 mt-1">R$ 850.000,00</p>
-                                <p class="text-[10px] text-stone-400">200 Pix emitidos</p>
+
+                        <div class="p-5 space-y-5">
+                            <!-- Cards Consolidados -->
+                            <div>
+                                <p class="text-[11px] font-bold text-stone-500 uppercase tracking-wider mb-2">Consolidado Operacional (Exemplo Ilustrativo)</p>
+                                <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+                                    <div class="border-t-4 border-stone-800 bg-stone-50 p-3 rounded">
+                                        <p class="text-[10px] text-stone-500 font-bold">TOTAL EMITIDO</p>
+                                        <p class="text-sm sm:text-base font-extrabold text-stone-900 mt-1">R$ 1.250.000,00</p>
+                                        <p class="text-[10px] text-stone-500">295 Pix emitidos</p>
+                                    </div>
+                                    <div class="border-t-4 border-emerald-600 bg-stone-50 p-3 rounded">
+                                        <p class="text-[10px] text-stone-500 font-bold">PAGO CONFIRMADO</p>
+                                        <p class="text-sm sm:text-base font-extrabold text-emerald-700 mt-1">R$ 1.198.000,00</p>
+                                        <p class="text-[10px] text-stone-500">258 Pix pagos</p>
+                                    </div>
+                                    <div class="border-t-4 border-rose-600 bg-stone-50 p-3 rounded">
+                                        <p class="text-[10px] text-stone-500 font-bold">TAXA LIQUIDAÇÃO</p>
+                                        <p class="text-sm sm:text-base font-extrabold text-stone-900 mt-1">95,8%</p>
+                                        <p class="text-[10px] text-stone-500">Em qtd: 87,4%</p>
+                                    </div>
+                                    <div class="border-t-4 border-stone-300 bg-stone-50 p-3 rounded">
+                                        <p class="text-[10px] text-stone-500 font-bold">EM ABERTO (PRAZO)</p>
+                                        <p class="text-sm sm:text-base font-extrabold text-stone-700 mt-1">R$ 0,00</p>
+                                        <p class="text-[10px] text-stone-500">0 aguardando</p>
+                                    </div>
+                                    <div class="border-t-4 border-amber-500 bg-stone-50 p-3 rounded col-span-2 sm:col-span-1">
+                                        <p class="text-[10px] text-stone-500 font-bold">QUEBRA DE ACORDO</p>
+                                        <p class="text-sm sm:text-base font-extrabold text-amber-700 mt-1">R$ 52.000,00</p>
+                                        <p class="text-[10px] text-stone-500">37 QR expirados</p>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Pago Confirmado</p>
-                                <p class="text-base font-bold text-emerald-700 mt-1">R$ 816.000,00</p>
-                                <p class="text-[10px] text-stone-400">168 Pix pagos</p>
+
+                            <!-- Faixa de Monitoramento API -->
+                            <div class="bg-emerald-100/80 border border-emerald-300 text-emerald-950 text-xs font-semibold px-4 py-2.5 rounded-lg text-center">
+                                ✅ Sem falhas de API: todo Pix do [CRM_COBRANÇA] pago no [BANCO_PARCEIRO] está com baixa registrada.
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Taxa Liquidação</p>
-                                <p class="text-base font-bold text-amber-700 mt-1">96,0%</p>
-                                <p class="text-[10px] text-stone-400">Em qtd: 84,0%</p>
+
+                            <!-- Mini Tabela de Tratativas Administrativas -->
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                                <div class="border border-stone-200 rounded-lg overflow-hidden">
+                                    <div class="bg-[#3b0d11] text-white px-3 py-1.5 font-semibold">Resumo do Mês</div>
+                                    <div class="divide-y divide-stone-200">
+                                        <div class="flex justify-between px-3 py-2"><span>Pago</span><span class="font-bold text-emerald-700">R$ 1.198.000,00 (95,8%)</span></div>
+                                        <div class="flex justify-between px-3 py-2 bg-stone-50"><span>Quebra de acordo</span><span class="font-bold text-amber-700">R$ 52.000,00 (4,2%)</span></div>
+                                    </div>
+                                </div>
+                                <div class="border border-stone-200 rounded-lg overflow-hidden">
+                                    <div class="bg-[#3b0d11] text-white px-3 py-1.5 font-semibold">Tratativas & Auditoria Operacional</div>
+                                    <div class="divide-y divide-stone-200">
+                                        <div class="flex justify-between px-3 py-2 bg-emerald-50/60"><span>Falha API — acionar TI</span><span class="font-bold">0 (R$ 0,00)</span></div>
+                                        <div class="flex justify-between px-3 py-2"><span>CRM pago s/ crédito em conta</span><span class="font-bold">0 (R$ 0,00)</span></div>
+                                        <div class="flex justify-between px-3 py-2 bg-amber-50/60"><span>Boleto original a cancelar (≤ 15d)</span><span class="font-bold text-amber-800">Triado automaticamente</span></div>
+                                    </div>
+                                </div>
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Quebra de Acordo</p>
-                                <p class="text-base font-bold text-rose-700 mt-1">R$ 34.000,00</p>
-                                <p class="text-[10px] text-stone-400">32 QR expirados</p>
-                            </div>
+                        </div>
+
+                        <!-- Barra de Abas Inferiores Estilo Google Sheets -->
+                        <div class="bg-stone-100 border-t border-stone-300 px-4 py-2 flex flex-wrap gap-2 text-[11px] font-medium text-stone-600">
+                            <span class="bg-white text-emerald-900 font-bold px-2.5 py-1 rounded shadow-2xs border-b-2 border-emerald-700">Dashboard_Pix</span>
+                            <span class="px-2.5 py-1">Repasse_Validado</span>
+                            <span class="px-2.5 py-1">Quebra_Acordo_Pix</span>
+                            <span class="px-2.5 py-1">Em_Aberto_Pix</span>
+                            <span class="px-2.5 py-1">Extrato_Banco</span>
+                            <span class="px-2.5 py-1 text-rose-700 font-semibold">Divergências_API</span>
                         </div>
                     </div>
                 `,
@@ -520,11 +623,11 @@
     E --> H`,
                 regras: [
                     { titulo: '🔑 Chave Única Anti-Duplicidade', desc: 'Contrato + Emissão + Valor em centavos impede duplicação de linhas entre execuções diárias.' },
-                    { titulo: '🧾 Consolidação Pagamento Único', desc: 'Um Pix que quita múltiplos contratos é contabilizado uma única vez no caixa.' },
-                    { titulo: '🛡️ Travas de Integridade', desc: 'Validação manual do analista é soberana; status "Pago" nunca é rebaixado.' },
-                    { titulo: '🚨 Auditoria de API (TI)', desc: 'Crédito no banco sem baixa no CRM isola o título na aba Divergências e alerta a TI.' }
+                    { titulo: '🧾 Consolidação Pagamento Único', desc: 'Um Pix que quita múltiplos contratos é contabilizado uma única vez no caixa, zerando as demais linhas.' },
+                    { titulo: '🛡️ Travas Bidirecionais de API', desc: 'Detecta tanto crédito no banco sem baixa no CRM quanto baixa no CRM sem entrada bancária.' },
+                    { titulo: '📅 Regra dos 15 Dias (Boleto Original)', desc: 'Classifica automaticamente se o boleto original deve ser cancelado (≤ 15d) ou se já seguiu para protesto.' }
                 ],
-                stack: ['Google Apps Script (V8)', 'Google Sheets', 'Slack Block Kit (Webhook)', 'Gmail (MailApp)', 'LockService & PropertiesService'],
+                portabilidade: 'Desenvolvido em Google Apps Script pela agilidade de implantação, segurança de acesso corporativo e integração nativa com Gmail e Slack. Toda a matriz de cruzamento em 3 fases e as travas de integridade são modulares e podem ser facilmente migradas para Python/SQL ou conectadas direto à API bancária em qualquer operação financeira.',
                 codigo: `// Decide ação sobre o boleto original após confirmação do Pix (Atraso = Pagamento - Vencimento)
 function classificarAcao_(titulo) {
   var ref = titulo.pagamento || titulo.creditoData;
@@ -533,7 +636,7 @@ function classificarAcao_(titulo) {
   var vencs = titulo.vencs.slice().sort();
   var atrasoMax = diasEntre_(vencs[0], ref);               // Parcela mais antiga
   var atrasoMin = diasEntre_(vencs[vencs.length - 1], ref); // Parcela mais nova
-  var LIMITE = CFG.DIAS_PROTESTO;                          // Parâmetro de negócio (ex: 14 dias)
+  var LIMITE = CFG.DIAS_PROTESTO;                          // Parâmetro de negócio (ex: 15 dias)
 
   var acao = atrasoMin > LIMITE ? ACAO.PROTESTADO          // Todas passaram do limite
            : atrasoMax > LIMITE ? ACAO.MISTO               // Parcelas mistas: revisão humana
@@ -549,14 +652,28 @@ if (statusAnterior === STATUS.PAGO &&
             },
 
             bpo_pa: {
-                categoria: 'Auditoria & Governança BPO • Fase 1 (1 a 60 dias)',
+                categoria: 'Auditoria & Governança BPO • Carteira ~R$ 18M (5k CNPJs)',
                 titulo: '2. Dashboard de Acompanhamento BPO — Cobrança (P.A. Fixa)',
-                antes: 'Na operação terceirizada de cobrança (atrasos de 1 a 60 dias) contratada por Posição de Atendimento (P.A.) fixa, a gestão dependia de consolidações manuais e conferência de ponto em planilhas soltas. Havia risco de descobrir tarde desvios no ritmo da meta mensal, pagar horas de P.A. sem validar o contrato e manter CNPJs expostos.',
-                depois: 'Painel executivo automatizado que cruza metas (Metabase), gerações/pagamentos diários do parceiro e relatórios de login/logout das operadoras. Calcula a meta diária ajustada por déficit, o atingimento ponderado e o fechamento de horas com abatimento automático na nota fiscal. Aplica pseudonimização HMAC-SHA256 na ingestão.',
                 kpis: [
+                    { label: 'Carteira Monitorada', valor: '~R$ 18 Milhões', desc: 'Atrasos de 1 a 60 dias (~5k CNPJs)' },
                     { label: 'Fechamento Mensal', valor: '15 min', desc: 'Antes levava de 2h a 4h manuais' },
-                    { label: 'Privacidade LGPD', valor: 'HMAC-SHA256', desc: 'CNPJ convertido em hash irreversível' },
-                    { label: 'Governança P.A.', valor: 'Abatimento Auto', desc: 'Desconto em nota se houver déficit' }
+                    { label: 'Proteção LGPD', valor: 'HMAC-SHA256', desc: 'Anonimização automática na ingestão' }
+                ],
+                dor: 'Na gestão de uma carteira de ~R$ 18 milhões terceirizada por Posição de Atendimento (P.A.) fixa, a consolidação de metas e ponto era feita em planilhas soltas. O risco era pagar por horas ociosas de P.A. sem validar o contrato, descobrir desvios de meta tarde demais e manter milhares de CNPJs expostos.',
+                solucao: 'Painel executivo automatizado que cruza metas (Metabase), pagamentos diários e relatórios de login/logout das operadoras. Calcula a meta diária ajustada por déficit, o atingimento ponderado e o fechamento exato de horas com abatimento financeiro na nota fiscal.',
+                olhoClinico: [
+                    {
+                        titulo: '⏱️ Auditoria de Horas Contratadas vs. Entregues (Abatimento em Nota)',
+                        texto: 'Ao cruzar os logs reais de login/logout com a grade contratual de P.A.s e feriados, o sistema identifica qualquer déficit operacional além da margem tolerada e calcula automaticamente o valor financeiro a ser abatido da nota fiscal do fornecedor.'
+                    },
+                    {
+                        titulo: '🔐 Blindagem de Dados Sensíveis na Origem (LGPD)',
+                        texto: 'Para evitar vazamento ou exposição de dados de ~5 mil clientes, desenhei uma rotina que lê o arquivo do parceiro em memória, converte cada CNPJ em um código criptográfico irreversível (HMAC-SHA256), descarta nomes e exclui o arquivo temporário imediatamente.'
+                    },
+                    {
+                        titulo: '📈 Meta Diária Dinâmica com Recuperação de Déficit',
+                        texto: 'Em vez de uma meta linear estática, o painel redistribui automaticamente o déficit acumulado até o dia anterior pelos dias úteis restantes do mês, dando à gestão visibilidade real do ritmo necessário para bater o fechamento.'
+                    }
                 ],
                 chartConfig: {
                     titulo: 'Redução de Tempo Operacional (Minutos)',
@@ -567,33 +684,55 @@ if (statusAnterior === STATUS.PAGO &&
                         { label: 'Hoje (Automatizado)', data: [5, 15], backgroundColor: '#059669', borderRadius: 6 }
                     ]
                 },
-                mockupHtml: `
-                    <div class="border border-stone-200 rounded-xl overflow-hidden">
-                        <div class="bg-emerald-950 text-white px-4 py-2 text-xs font-semibold flex justify-between">
-                            <span>📊 Prévia do Painel BPO & Validador de Horas (Dados Ilustrativos)</span>
-                            <span class="text-amber-400">Carteira: 1 a 60 dias</span>
+                telaHtml: `
+                    <div class="border border-stone-300 rounded-xl overflow-hidden shadow-sm bg-white">
+                        <div class="bg-emerald-950 text-white px-5 py-3.5 flex flex-wrap justify-between items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-base">Painel Executivo BPO — Operação P.A. Fixa (1 a 60 dias)</h4>
+                                <p class="text-[11px] text-stone-300">Atingimento Ponderado, Ritmo Diário & Validador Contratual • Dados Ilustrativos</p>
+                            </div>
+                            <span class="bg-amber-500/20 border border-amber-400/40 text-amber-300 text-[11px] font-semibold px-3 py-1 rounded-full">
+                                🔐 LGPD HMAC-SHA256 Ativo
+                            </span>
                         </div>
-                        <div class="p-4 bg-stone-50 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Atingimento Ponderado</p>
-                                <p class="text-base font-bold text-emerald-700 mt-1">94,2%</p>
-                                <p class="text-[10px] text-stone-400">Ritmo esperado: 95,0%</p>
+
+                        <div class="p-5 space-y-5">
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Atingimento Ponderado</p>
+                                    <p class="text-lg font-extrabold text-emerald-700 mt-1">94,2%</p>
+                                    <p class="text-[10px] text-stone-500">Ritmo esperado: 95,0%</p>
+                                </div>
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Meta Ajustada (Próx. Dia)</p>
+                                    <p class="text-lg font-extrabold text-stone-900 mt-1">R$ 68.500,00</p>
+                                    <p class="text-[10px] text-stone-500">Inclui déficit acumulado</p>
+                                </div>
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Horas Entregues P.A.</p>
+                                    <p class="text-lg font-extrabold text-amber-700 mt-1">96,5%</p>
+                                    <p class="text-[10px] text-stone-500">1.544h / 1.600h contratadas</p>
+                                </div>
+                                <div class="border border-rose-200 bg-rose-50/80 p-3 rounded-lg">
+                                    <p class="text-[10px] text-rose-900 font-bold uppercase">Abatimento em Nota</p>
+                                    <p class="text-lg font-extrabold text-rose-700 mt-1">R$ 1.820,00</p>
+                                    <p class="text-[10px] text-rose-600">Déficit acima da margem</p>
+                                </div>
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Meta Ajustada Dia</p>
-                                <p class="text-base font-bold text-stone-900 mt-1">R$ 42.500,00</p>
-                                <p class="text-[10px] text-stone-400">Inclui déficit acumulado</p>
+
+                            <div class="bg-stone-50 border border-stone-200 rounded-lg p-3.5 text-xs text-stone-700 flex flex-wrap justify-between items-center gap-2">
+                                <span><strong>Reporte Diário Automatizado:</strong> Card executivo e resumo de performance gerados prontos para envio à operação.</span>
+                                <span class="text-emerald-800 font-bold">✓ Carga Idempotente Verificada</span>
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Horas Entregues P.A.</p>
-                                <p class="text-base font-bold text-amber-700 mt-1">96,5%</p>
-                                <p class="text-[10px] text-stone-400">1.544h / 1.600h</p>
-                            </div>
-                            <div class="bg-rose-50 p-3 rounded-lg border border-rose-200">
-                                <p class="text-[10px] text-rose-800 font-bold uppercase">Abatimento em Nota</p>
-                                <p class="text-base font-bold text-rose-700 mt-1">R$ 1.820,00</p>
-                                <p class="text-[10px] text-rose-600">Déficit acima da margem</p>
-                            </div>
+                        </div>
+
+                        <div class="bg-stone-100 border-t border-stone-300 px-4 py-2 flex flex-wrap gap-2 text-[11px] font-medium text-stone-600">
+                            <span class="bg-white text-emerald-900 font-bold px-2.5 py-1 rounded shadow-2xs border-b-2 border-emerald-700">Dashboard</span>
+                            <span class="px-2.5 py-1">MetaDiaria</span>
+                            <span class="px-2.5 py-1">Validador_Horas_PA</span>
+                            <span class="px-2.5 py-1">Resultados_Aging</span>
+                            <span class="px-2.5 py-1">Reporte_Card</span>
+                            <span class="px-2.5 py-1">LogCarga</span>
                         </div>
                     </div>
                 `,
@@ -621,12 +760,12 @@ if (statusAnterior === STATUS.PAGO &&
     F --> H
     F --> I`,
                 regras: [
-                    { titulo: '🔐 Pseudonimização HMAC-SHA256', desc: 'Converte CNPJ em código irreversível na leitura, descarta nomes e apaga a cópia temporária.' },
-                    { titulo: '⏱️ Validador de Horas & Abatimento', desc: 'Cruza login/logout vs. P.A.s contratadas e calcula desconto financeiro além da margem.' },
+                    { titulo: '🔐 Pseudonimização HMAC-SHA256', desc: 'Converte CNPJ em código irreversível na leitura, descarta nomes e apaga a cópia temporária mesmo em caso de erro.' },
+                    { titulo: '⏱️ Validador de Horas & Abatimento', desc: 'Cruza login/logout vs. P.A.s contratadas e calcula desconto financeiro além da margem contratual.' },
                     { titulo: '📈 Meta Diária Ajustada por Déficit', desc: 'Redistribui automaticamente o saldo não atingido pelos dias úteis restantes (via aba Feriados).' },
-                    { titulo: '🔄 Carga Idempotente & Auditoria', desc: 'Assinatura de arquivo impede reprocessamento duplicado e preserva histórico fechado.' }
+                    { titulo: '🔄 Carga Idempotente & Auditoria', desc: 'Assinatura digital do arquivo impede reprocessamento duplicado e preserva histórico fechado.' }
                 ],
-                stack: ['Google Apps Script (V8)', 'Google Drive API v3', 'Utilities (HMAC-SHA256)', 'Google Sheets (LET/WORKDAY)', 'LockService & PropertiesService'],
+                portabilidade: 'Construído sobre Google Sheets + Drive API v3 para permitir auditoria colaborativa segura sem custo de infraestrutura. A arquitetura de cálculo de SLA de P.A., ponderação de metas e anonimização HMAC é totalmente replicável para qualquer operação terceirizada (call center, cobrança ou atendimento).',
                 codigo: `/** Carga diária: lê arquivo do parceiro BPO, pseudonimiza CNPJ e apaga cópia temporária. */
 function atualizarDados(opcoes) {
   const lock = LockService.getScriptLock();
@@ -657,51 +796,128 @@ function atualizarDados(opcoes) {
             },
 
             bpo_digital: {
-                categoria: 'Auditoria & Governança BPO • Fechamento & Comissões',
+                categoria: 'Auditoria & Governança BPO • ~12k Notas / ~R$ 18M Carteira',
                 titulo: '3. Gestão de Indicadores & Auditoria — BPO Digital (IA)',
-                antes: 'A comissão do BPO de Cobrança Digital (IA) era apurada pelo próprio parceiro com base nas faturas que afirmava ter recuperado. Conferir manualmente se o pagamento entrou, se houve tabulação de acordo no CRM e se a régua progressiva foi respeitada expunha a empresa ao risco de pagar comissão por acordos de outros canais ou cartório.',
-                depois: 'Motor de auditoria que cruza três bases (Pagamentos, Faturas do Parceiro e CRM) via chave NF + vencimento, recalculando a comissão exata pela régua contratual escalonada. Isola divergências em fila de validação com motivos padronizados (De-Para) e bloqueia o envio do fechamento enquanto houver pendências.',
                 kpis: [
-                    { label: 'Glosa Auditada', valor: '~34%', desc: 'Bloqueio de comissões indevidas no ciclo' },
-                    { label: 'Taxa Efetiva', valor: '8,6%', desc: 'Recálculo soberano pela régua contratual' },
-                    { label: 'Governança Envio', valor: 'Trava Zero Erro', desc: 'Bloqueia PDF se houver caso pendente' }
+                    { label: 'Glosa Auditada', valor: '~34%', desc: 'Comissões indevidas bloqueadas no ciclo' },
+                    { label: 'Escala de Auditoria', valor: '~12k Notas', desc: 'Validação automática de tabulação CRM' },
+                    { label: 'Governança Envio', valor: 'Trava Zero Erro', desc: 'Bloqueia fechamento com pendências' }
+                ],
+                dor: 'O BPO de Cobrança Digital (IA) enviava sua própria apuração de comissões sobre uma carteira de ~12 mil notas. Validar manualmente se cada pagamento era mérito real do parceiro e se o acordo estava tabulado no CRM exigia abrir caso a caso — gerando risco de pagar comissão duplicada e continuar cobrando clientes que já haviam negociado.',
+                solucao: 'Motor de auditoria cruzada (Pagamentos x Faturas Parceiro x CRM) via chave NF + vencimento. Recalcula a comissão exata pela régua escalonada de atraso, glosa pagamentos ocorridos por outros canais, valida tabulações de acordo em lote e gera o relatório final em PDF com trava de segurança.',
+                olhoClinico: [
+                    {
+                        titulo: '🚫 Fim do Comissionamento Duplicado (Concorrentes & Cartório)',
+                        texto: 'Ao auditar os relatórios do BPO digital, identifiquei que o parceiro contabilizava pagamentos feitos via protesto em cartório ou recuperados por outra assessoria concorrente, solicitando comissão indevida. O sistema agora cruza os canais e glosa automaticamente essas cobranças, evitando prejuízo financeiro direto.'
+                    },
+                    {
+                        titulo: '🛡️ Proteção ao Cliente: Validação de Tabulação de Acordo em Lote',
+                        texto: 'Para evitar que um cliente que já fechou acordo continuasse recebendo régua de cobrança indevida, precisávamos antes abrir os cadastros um a um para conferir a tabulação. Automatizei essa leitura cruzando a base de eventos do CRM, validando milhares de registros em segundos.'
+                    },
+                    {
+                        titulo: '🔒 Trava Soberana de Fechamento & Feedback Estruturado',
+                        texto: 'O sistema impede o envio do fechamento por e-mail/PDF enquanto houver qualquer linha pendente de decisão ou sem motivo padronizado (De-Para), gerando um dossiê transparente para o parceiro corrigir suas falhas na origem.'
+                    }
                 ],
                 chartConfig: {
                     titulo: 'Auditoria de Faturamento Mensal (Ciclo Exemplo - R$)',
-                    subtitulo: 'Comparativo entre valor cobrado pelo parceiro vs. valor aprovado após auditoria.',
+                    subtitulo: 'Comparativo entre valor cobrado pelo parceiro vs. valor aprovado após glosas.',
                     labels: ['Ciclo de Apuração'],
                     datasets: [
                         { label: 'Cobrado pelo Parceiro (R$)', data: [3200], backgroundColor: '#94a3b8', borderRadius: 6, barThickness: 45 },
                         { label: 'Aprovado Auditado (R$)', data: [2100], backgroundColor: '#b45309', borderRadius: 6, barThickness: 45 }
                     ]
                 },
-                mockupHtml: `
-                    <div class="border border-stone-200 rounded-xl overflow-hidden">
-                        <div class="bg-emerald-950 text-white px-4 py-2 text-xs font-semibold flex justify-between">
-                            <span>📊 Prévia da Conferência de Comissão (Dados Ilustrativos)</span>
-                            <span class="text-amber-400">Pronto para Enviar: SIM</span>
+                telaHtml: `
+                    <div class="border border-stone-300 rounded-xl overflow-hidden shadow-sm bg-white">
+                        <!-- Cabeçalho Estilo Tela Real -->
+                        <div class="bg-[#3b0d11] text-white px-5 py-3.5 flex flex-wrap justify-between items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-base">BPO Cobrança Digital (IA) • Conferência de Recebimentos e Comissão</h4>
+                                <p class="text-[11px] text-stone-300">Cruzamento Triplo (Pagamentos x Parceiro x CRM) • Dados Ilustrativos</p>
+                            </div>
+                            <span class="bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[11px] font-semibold px-3 py-1 rounded-full">
+                                ✓ Controles OK • Pronto para Enviar: SIM
+                            </span>
                         </div>
-                        <div class="p-4 bg-stone-50 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Recuperado Acumulado</p>
-                                <p class="text-base font-bold text-stone-900 mt-1">R$ 75.000,00</p>
-                                <p class="text-[10px] text-stone-400">95 faturas</p>
+
+                        <div class="p-5 space-y-5">
+                            <!-- KPIs Superiores -->
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Recuperado Acumulado</p>
+                                    <p class="text-base sm:text-lg font-extrabold text-rose-700 mt-1">R$ 75.000,00</p>
+                                    <p class="text-[10px] text-stone-500">95 faturas recuperadas</p>
+                                </div>
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Comissão / Recebido</p>
+                                    <p class="text-base sm:text-lg font-extrabold text-stone-900 mt-1">8,6%</p>
+                                    <p class="text-[10px] text-stone-500">Régua escalonada (5% a 20%)</p>
+                                </div>
+                                <div class="border border-stone-200 bg-stone-50 p-3 rounded-lg">
+                                    <p class="text-[10px] text-stone-500 font-bold uppercase">Cobrado pelo BPO (Mês)</p>
+                                    <p class="text-base sm:text-lg font-extrabold text-stone-400 line-through mt-1">R$ 3.200,00</p>
+                                    <p class="text-[10px] text-stone-500">49 linhas submetidas</p>
+                                </div>
+                                <div class="border border-emerald-300 bg-emerald-50/70 p-3 rounded-lg">
+                                    <p class="text-[10px] text-emerald-900 font-bold uppercase">Comissão Final a Pagar</p>
+                                    <p class="text-base sm:text-lg font-extrabold text-emerald-800 mt-1">R$ 2.100,00</p>
+                                    <p class="text-[10px] text-emerald-700 font-semibold">R$ 1.100,00 glosados</p>
+                                </div>
                             </div>
-                            <div class="bg-white p-3 rounded-lg border border-stone-200">
-                                <p class="text-[10px] text-stone-500 font-bold uppercase">Cobrado Parceiro</p>
-                                <p class="text-base font-bold text-stone-400 line-through mt-1">R$ 3.200,00</p>
-                                <p class="text-[10px] text-stone-400">49 linhas</p>
+
+                            <!-- Tabela de Status das Faturas (Fiel à Tela Real) -->
+                            <div class="overflow-x-auto border border-stone-200 rounded-lg">
+                                <table class="w-full text-left border-collapse text-xs">
+                                    <thead>
+                                        <tr class="bg-[#3b0d11] text-white">
+                                            <th class="p-2.5">Status de Auditoria</th>
+                                            <th class="p-2.5 text-center">Linhas</th>
+                                            <th class="p-2.5 text-right">Cobrado BPO</th>
+                                            <th class="p-2.5 text-right">Comissão Exata</th>
+                                            <th class="p-2.5 text-right">A Pagar</th>
+                                            <th class="p-2.5">Tratativa Padronizada</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="divide-y divide-stone-200">
+                                        <tr>
+                                            <td class="p-2.5 font-semibold text-emerald-800">OK (Validado)</td>
+                                            <td class="p-2.5 text-center">24</td>
+                                            <td class="p-2.5 text-right">R$ 1.620,00</td>
+                                            <td class="p-2.5 text-right">R$ 1.619,95</td>
+                                            <td class="p-2.5 text-right font-bold text-emerald-800">R$ 1.619,95</td>
+                                            <td class="p-2.5 text-stone-600">Pagar valor exato recalculado</td>
+                                        </tr>
+                                        <tr class="bg-amber-50/50">
+                                            <td class="p-2.5 font-semibold text-amber-800">Sem acordo no CRM</td>
+                                            <td class="p-2.5 text-center">6</td>
+                                            <td class="p-2.5 text-right">R$ 480,05</td>
+                                            <td class="p-2.5 text-right">R$ 480,05</td>
+                                            <td class="p-2.5 text-right font-bold text-stone-800">R$ 480,05</td>
+                                            <td class="p-2.5 text-stone-600">Revisar tabulação CRM / Ponto de melhoria</td>
+                                        </tr>
+                                        <tr class="bg-rose-50/50">
+                                            <td class="p-2.5 font-semibold text-rose-800">Fora da base de comissão</td>
+                                            <td class="p-2.5 text-center">19</td>
+                                            <td class="p-2.5 text-right">R$ 1.100,00</td>
+                                            <td class="p-2.5 text-right">R$ 0,00</td>
+                                            <td class="p-2.5 text-right font-bold text-rose-700">R$ 0,00</td>
+                                            <td class="p-2.5 text-stone-600">Glosado (cartório ou BPO concorrente)</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
                             </div>
-                            <div class="bg-emerald-50 p-3 rounded-lg border border-emerald-200">
-                                <p class="text-[10px] text-emerald-900 font-bold uppercase">Aprovado a Pagar</p>
-                                <p class="text-base font-bold text-emerald-800 mt-1">R$ 2.100,00</p>
-                                <p class="text-[10px] text-emerald-700">Régua exata</p>
-                            </div>
-                            <div class="bg-amber-50 p-3 rounded-lg border border-amber-200">
-                                <p class="text-[10px] text-amber-900 font-bold uppercase">Economia (Glosa)</p>
-                                <p class="text-base font-bold text-amber-700 mt-1">R$ 1.100,00</p>
-                                <p class="text-[10px] text-amber-700">Cartório / Sem acordo</p>
-                            </div>
+                        </div>
+
+                        <!-- Barra de Abas Inferiores -->
+                        <div class="bg-stone-100 border-t border-stone-300 px-4 py-2 flex flex-wrap gap-2 text-[11px] font-medium text-stone-600">
+                            <span class="px-2.5 py-1">Dashboard</span>
+                            <span class="bg-white text-emerald-900 font-bold px-2.5 py-1 rounded shadow-2xs border-b-2 border-emerald-700">Conferência</span>
+                            <span class="px-2.5 py-1">Relatório_PDF</span>
+                            <span class="px-2.5 py-1">De_Para_Motivos</span>
+                            <span class="px-2.5 py-1">Régua_Comissão</span>
+                            <span class="px-2.5 py-1">Envios_Log</span>
+                            <span class="px-2.5 py-1">Histórico</span>
                         </div>
                     </div>
                 `,
@@ -727,12 +943,12 @@ function atualizarDados(opcoes) {
     F -- "SIM" --> G
     F -- "SIM" --> H`,
                 regras: [
-                    { titulo: '⚖️ Recálculo Soberano pela Régua', desc: 'Ignora arredondamentos do parceiro; paga apenas o percentual exato da faixa de atraso.' },
-                    { titulo: '🔍 Validação Cruzada no CRM', desc: 'Exige tabulação válida de acordo; bloqueia pagamentos via cartório ou BPO concorrente.' },
-                    { titulo: '🔒 Trava "Pronto para Enviar?"', desc: 'Impede disparo do e-mail/PDF se houver qualquer caso pendente ou sem motivo De-Para.' },
-                    { titulo: '📑 Feedback Estruturado ao Parceiro', desc: 'Relatório PDF separa faturas aprovadas, glosas justificadas e pontos de melhoria.' }
+                    { titulo: '⚖️ Recálculo Soberano pela Régua', desc: 'Ignora arredondamentos do parceiro; paga apenas o percentual exato da faixa de atraso sobre o valor recebido.' },
+                    { titulo: '🚫 Glosa de Canais Concorrentes & Cartório', desc: 'Identifica títulos pagos via cartório ou outra assessoria, bloqueando comissão duplicada.' },
+                    { titulo: '🔍 Auditoria em Lote de Tabulação CRM', desc: 'Verifica automaticamente se o evento de acordo foi registrado para retirar o cliente da régua de cobrança.' },
+                    { titulo: '🔒 Trava "Pronto para Enviar?"', desc: 'Impede disparo do e-mail/PDF se houver qualquer caso pendente ou sem justificativa padronizada.' }
                 ],
-                stack: ['Google Apps Script', 'Google Sheets (INDEX/MATCH/FILTER)', 'Gmail (GmailApp)', 'HtmlService (Conversão PDF)', 'Google Drive (Arquivamento Mensal)'],
+                portabilidade: 'Implementado em Google Apps Script + Sheets para dar autonomia imediata à equipe financeira auditar faturas, aplicar exceções justificadas e gerar relatórios PDF formais. A estrutura de matriz de elegibilidade e glosa é universal e replicável para auditar qualquer contrato de BPO ou comissão comercial.',
                 codigo: `/** Separa linhas conciliadas em: a pagar, glosadas (não pagas) e pontos de melhoria. */
 function classificar_(linhas) {
   var g = { pagar: [], naoPagos: [], melhorias: [], pendentes: [] };
@@ -766,7 +982,7 @@ function classificar_(linhas) {
             }
         };
 
-        // Filtro de Projetos na Tela Inicial
+        // Filtro de Projetos
         function filtrarProjetos(categoria) {
             document.querySelectorAll('.filter-btn').forEach(btn => {
                 if (btn.dataset.filter === categoria) {
@@ -785,7 +1001,7 @@ function classificar_(linhas) {
             });
         }
 
-        // Abrir Modal do Projeto
+        // Abrir Modal
         function abrirProjeto(id) {
             projetoAtualId = id;
             const p = projetosData[id];
@@ -807,12 +1023,12 @@ function classificar_(linhas) {
             abrirProjeto(ordemProjetos[novoIdx]);
         }
 
-        // Alternar Abas dentro do Modal
+        // Alternar Abas no Modal
         async function mudarAbaModal(aba) {
             document.querySelectorAll('.modal-tab-btn').forEach(btn => {
-                btn.className = 'modal-tab-btn py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer';
+                btn.className = 'modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-transparent text-stone-500 hover:text-stone-800 cursor-pointer';
             });
-            document.getElementById(`tab-btn-${aba}`).className = 'modal-tab-btn py-3.5 border-b-2 border-emerald-900 text-emerald-950 cursor-pointer';
+            document.getElementById(`tab-btn-${aba}`).className = 'modal-tab-btn whitespace-nowrap py-3.5 border-b-2 border-emerald-900 text-emerald-950 cursor-pointer';
 
             const p = projetosData[projetoAtualId];
             const body = document.getElementById('modal-body');
@@ -833,26 +1049,35 @@ function classificar_(linhas) {
                     <!-- Problema vs Solução -->
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         <div class="bg-rose-50/60 border border-rose-200 rounded-xl p-5">
-                            <h4 class="text-xs font-bold text-rose-900 uppercase tracking-wide">⚠️ Gargalo Anterior (Antes)</h4>
-                            <p class="text-stone-700 text-xs sm:text-sm mt-2 leading-relaxed">${p.antes}</p>
+                            <h4 class="text-xs font-bold text-rose-900 uppercase tracking-wide">⚠️ O Risco Financeiro (Antes)</h4>
+                            <p class="text-stone-700 text-xs sm:text-sm mt-2 leading-relaxed">${p.dor}</p>
                         </div>
                         <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-5">
-                            <h4 class="text-xs font-bold text-emerald-950 uppercase tracking-wide">✅ Solução Implementada (Hoje)</h4>
-                            <p class="text-stone-700 text-xs sm:text-sm mt-2 leading-relaxed">${p.depois}</p>
+                            <h4 class="text-xs font-bold text-emerald-950 uppercase tracking-wide">✅ A Blindagem Criada (Hoje)</h4>
+                            <p class="text-stone-700 text-xs sm:text-sm mt-2 leading-relaxed">${p.solucao}</p>
                         </div>
                     </div>
 
-                    <!-- Gráfico + Mockup -->
-                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                        <div class="lg:col-span-5 bg-white border border-stone-200 rounded-xl p-4">
+                    <!-- Bastidores: Olho Clínico + Gráfico -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                        <div class="lg:col-span-7 space-y-3">
+                            <h4 class="text-sm font-bold text-emerald-950 flex items-center gap-2">
+                                <span>🔎</span> Bastidores: Casos Reais Capturados pelo "Olho Clínico"
+                            </h4>
+                            ${p.olhoClinico.map(item => `
+                                <div class="bg-[#FAF9F5] border border-stone-200 rounded-xl p-4">
+                                    <p class="text-xs font-bold text-emerald-950">${item.titulo}</p>
+                                    <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">${item.texto}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <div class="lg:col-span-5 bg-white border border-stone-200 rounded-xl p-5">
                             <h4 class="font-bold text-stone-800 text-xs">${p.chartConfig.titulo}</h4>
-                            <p class="text-[11px] text-stone-500 mb-3">${p.chartConfig.subtitulo}</p>
-                            <div class="h-48">
+                            <p class="text-[11px] text-stone-500 mb-4">${p.chartConfig.subtitulo}</p>
+                            <div class="h-56">
                                 <canvas id="modalChart"></canvas>
                             </div>
-                        </div>
-                        <div class="lg:col-span-7">
-                            ${p.mockupHtml}
                         </div>
                     </div>
                 `;
@@ -873,6 +1098,23 @@ function classificar_(linhas) {
                 });
             }
 
+            if (aba === 'tela') {
+                body.innerHTML = `
+                    <div class="space-y-4">
+                        <div class="flex flex-wrap justify-between items-center gap-2">
+                            <div>
+                                <h4 class="font-bold text-emerald-950 text-sm">Interface Operacional & Gerencial em Produção</h4>
+                                <p class="text-xs text-stone-500">Reconstrução visual fiel do painel utilizado pela equipe, com dados ilustrativos em conformidade com a LGPD.</p>
+                            </div>
+                            <span class="text-[11px] font-semibold bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-lg">
+                                Google Workspace • Sheets UI
+                            </span>
+                        </div>
+                        ${p.telaHtml}
+                    </div>
+                `;
+            }
+
             if (aba === 'arquitetura') {
                 body.innerHTML = `
                     <div class="border border-stone-200 rounded-xl p-5 bg-[#FAF9F5]">
@@ -883,7 +1125,7 @@ function classificar_(linhas) {
                     </div>
 
                     <div>
-                        <h4 class="font-bold text-emerald-950 text-sm mb-3">Regras de Negócio & Proteção de Integridade</h4>
+                        <h4 class="font-bold text-emerald-950 text-sm mb-3">Travas de Negócio & Proteção de Integridade</h4>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             ${p.regras.map(r => `
                                 <div class="p-4 border border-stone-200 rounded-xl bg-white">
@@ -901,19 +1143,23 @@ function classificar_(linhas) {
 
             if (aba === 'codigo') {
                 body.innerHTML = `
-                    <div>
-                        <h4 class="font-bold text-emerald-950 text-sm mb-2">Stack Tecnológica & Serviços Utilizados</h4>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            ${p.stack.map(s => `<span class="text-xs font-medium bg-emerald-50 text-emerald-950 border border-emerald-200 px-3 py-1 rounded-lg">${s}</span>`).join('')}
+                    <div class="space-y-6">
+                        <div class="bg-emerald-50/70 border border-emerald-200 rounded-xl p-5">
+                            <h4 class="font-bold text-emerald-950 text-xs uppercase tracking-wide flex items-center gap-2">
+                                <span>🔄</span> Segurança & Portabilidade Multi-Plataforma
+                            </h4>
+                            <p class="text-stone-700 text-xs sm:text-sm mt-2 leading-relaxed">${p.portabilidade}</p>
                         </div>
 
-                        <div class="flex justify-between items-center mb-2">
-                            <h4 class="font-bold text-emerald-950 text-sm">Trecho Destaque da Lógica (Anonimizado)</h4>
-                            <button onclick="copiarCodigo()" id="btn-copy" class="text-xs bg-stone-200 hover:bg-stone-300 text-stone-800 font-semibold px-3 py-1 rounded-lg transition cursor-pointer">
-                                Copiar Código
-                            </button>
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="font-bold text-emerald-950 text-sm">Lógica Central Implementada (Apps Script — Anonimizado)</h4>
+                                <button onclick="copiarCodigo()" id="btn-copy" class="text-xs bg-stone-200 hover:bg-stone-300 text-stone-800 font-semibold px-3 py-1 rounded-lg transition cursor-pointer">
+                                    Copiar Código
+                                </button>
+                            </div>
+                            <pre id="code-block" class="bg-stone-900 text-stone-100 p-5 rounded-xl text-xs overflow-x-auto leading-relaxed"><code>${p.codigo}</code></pre>
                         </div>
-                        <pre id="code-block" class="bg-stone-900 text-stone-100 p-5 rounded-xl text-xs overflow-x-auto leading-relaxed"><code>${p.codigo}</code></pre>
                     </div>
                 `;
             }
@@ -927,7 +1173,6 @@ function classificar_(linhas) {
             setTimeout(() => btn.innerText = 'Copiar Código', 2000);
         }
 
-        // Fechar modal ao clicar fora ou apertar ESC
         document.getElementById('project-modal').addEventListener('click', function(e) {
             if (e.target === this) fecharModal();
         });
