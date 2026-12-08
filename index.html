@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio de Engenharia Financeira & Automações | Apps Script</title>
+    <title>Thayna Brassioli | Portfólio de Engenharia Financeira & Automações</title>
     
     <!-- Tailwind CSS (Estilização Executiva) -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -17,7 +17,7 @@
         mermaid.initialize({ startOnLoad: true, theme: 'neutral' });
     </script>
 
-    <!-- Fonte Inter -->
+    <!-- Fonte Inter e Fira Code -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     
     <style>
@@ -32,15 +32,19 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
             <div class="flex items-center space-x-3">
                 <div class="bg-emerald-500 text-slate-900 font-bold px-2.5 py-1 rounded text-sm">FIN-OPS</div>
-                <span class="font-semibold text-lg tracking-tight">Portfólio de Automações & Dados</span>
+                <div>
+                    <span class="font-semibold text-base sm:text-lg tracking-tight block leading-none">Thayna Brassioli</span>
+                    <span class="text-[11px] text-slate-400">Engenharia de Processos Financeiros & Automações</span>
+                </div>
             </div>
             <nav class="hidden md:flex space-x-6 text-sm text-slate-300">
                 <a href="#visao-geral" class="hover:text-white transition">Visão Geral</a>
-                <a href="#estudo-caso-pix" class="hover:text-white transition">Estudo de Caso: Pix</a>
-                <a href="#roadmap" class="hover:text-white transition">Ecossistema Completo</a>
+                <a href="#estudo-caso-pix" class="hover:text-white transition">1. Conciliação Pix</a>
+                <a href="#estudo-caso-bpo" class="hover:text-white transition">2. BPO Cobrança (P.A. Fixa)</a>
+                <a href="#roadmap" class="hover:text-white transition">Ecossistema (7)</a>
             </nav>
             <span class="text-xs bg-slate-800 border border-slate-700 px-3 py-1 rounded-full text-emerald-400">
-                Dados Anonimizados (Compliance)
+                LGPD & Dados Anonimizados
             </span>
         </div>
     </header>
@@ -49,12 +53,12 @@
     <section id="visao-geral" class="bg-gradient-to-b from-slate-900 to-slate-800 text-white py-14">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl">
-                <p class="text-emerald-400 font-medium text-sm uppercase tracking-wider mb-2">Engenharia de Processos Financeiros & Cobrança</p>
+                <p class="text-emerald-400 font-medium text-sm uppercase tracking-wider mb-2">Portfólio Técnico-Executivo • Financeiro & Cobrança</p>
                 <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
-                    Eficiência Operacional, Governança e Controle via Automação
+                    Eficiência Operacional, Governança de BPO e Controle via Automação
                 </h1>
                 <p class="text-slate-300 text-lg leading-relaxed">
-                    Repositório técnico-executivo das soluções desenvolvidas em Google Apps Script, integrações via API (Metabase, Slack, Gmail) e motores de auditoria para redução de falhas operacionais e ganho de escala no financeiro.
+                    Repositório de soluções desenvolvidas em Google Apps Script, criptografia de dados (LGPD) e integrações analíticas para auditoria de recebíveis, validação contratual de terceiros e eliminação de retrabalho operacional.
                 </p>
             </div>
 
@@ -63,22 +67,22 @@
                 <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
                     <p class="text-slate-400 text-xs uppercase font-semibold">Soluções Mapeadas</p>
                     <p class="text-3xl font-bold text-white mt-1">7 Sistemas</p>
-                    <p class="text-emerald-400 text-xs mt-2">Tesouraria, Auditoria & Ingestão</p>
+                    <p class="text-emerald-400 text-xs mt-2">Tesouraria, Auditoria BPO & Dados</p>
                 </div>
                 <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
-                    <p class="text-slate-400 text-xs uppercase font-semibold">Redução Rotina Pix (Atual)</p>
-                    <p class="text-3xl font-bold text-emerald-400 mt-1">-46%</p>
-                    <p class="text-slate-300 text-xs mt-2">~10,5h economizadas/mês (Meta: -85%)</p>
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Economia Estimada (2 Projetos)</p>
+                    <p class="text-3xl font-bold text-emerald-400 mt-1">~25h / mês</p>
+                    <p class="text-slate-300 text-xs mt-2">Redução direta de rotinas manuais</p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Segurança & Compliance</p>
+                    <p class="text-3xl font-bold text-white mt-1">HMAC-SHA256</p>
+                    <p class="text-emerald-400 text-xs mt-2">Pseudonimização na ingestão de dados</p>
                 </div>
                 <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
                     <p class="text-slate-400 text-xs uppercase font-semibold">Custo de Infraestrutura</p>
                     <p class="text-3xl font-bold text-white mt-1">R$ 0,00</p>
-                    <p class="text-emerald-400 text-xs mt-2">100% nativo Google Workspace + APIs</p>
-                </div>
-                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
-                    <p class="text-slate-400 text-xs uppercase font-semibold">Auditoria de Integração</p>
-                    <p class="text-3xl font-bold text-white mt-1">D+0 (Diária)</p>
-                    <p class="text-slate-300 text-xs mt-2">Detecção proativa de falhas de API</p>
+                    <p class="text-slate-300 text-xs mt-2">100% nativo Google Workspace + APIs</p>
                 </div>
             </div>
         </div>
@@ -87,9 +91,10 @@
     <!-- Conteúdo Principal -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
 
-        <!-- ESTUDO DE CASO 1: CONCILIAÇÃO PIX -->
+        <!-- ========================================================= -->
+        <!-- ESTUDO DE CASO 1: CONCILIAÇÃO PIX                         -->
+        <!-- ========================================================= -->
         <section id="estudo-caso-pix" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
-            <!-- Cabeçalho do Projeto -->
             <div class="bg-slate-900 text-white px-6 py-5 flex flex-wrap justify-between items-center gap-4">
                 <div>
                     <div class="flex items-center space-x-2">
@@ -105,7 +110,6 @@
             </div>
 
             <div class="p-6 sm:p-8 space-y-10">
-                
                 <!-- Problema vs Solução -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="bg-rose-50/60 border border-rose-200 rounded-xl p-5">
@@ -113,7 +117,7 @@
                             <span>⚠️</span> Gargalo Anterior (Antes)
                         </h3>
                         <p class="text-slate-700 text-sm mt-2 leading-relaxed">
-                            Mesmo com integração bancária via API, cada recebimento exigia conferência manual linha a linha (60 a 70 min/dia): localizar crédito no extrato, validar pagador, checar expiração de QR Code e decidir baixa/protesto do boleto original. Falhas silenciosas de baixa na API só eram descobertas tardiamente, além do alto custo fixo + variável de plataforma terceirizada.
+                            Mesmo com integração bancária via API, cada recebimento exigia conferência manual linha a linha (60 a 70 min/dia): localizar crédito no extrato, validar pagador, checar expiração de QR Code e decidir baixa/protesto do boleto original. Falhas silenciosas de baixa na API só eram descobertas tardiamente, além do custo fixo + variável de plataforma terceirizada.
                         </p>
                     </div>
                     <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-5">
@@ -126,7 +130,7 @@
                     </div>
                 </div>
 
-                <!-- Gráfico de Impacto de Tempo + Regras de Negócio -->
+                <!-- Gráfico + Regras -->
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                     <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-xl p-5">
                         <h3 class="font-semibold text-slate-800 text-sm mb-1">Evolução do Tempo Operacional (min/dia)</h3>
@@ -159,7 +163,7 @@
                     </div>
                 </div>
 
-                <!-- Diagrama de Arquitetura (Mermaid.js) -->
+                <!-- Diagrama Mermaid -->
                 <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/50">
                     <div class="flex justify-between items-center mb-3">
                         <h3 class="font-semibold text-slate-800 text-base">Arquitetura & Fluxo de Dados (Pipeline Diário)</h3>
@@ -197,20 +201,17 @@ flowchart LR
                     </div>
                 </div>
 
-                <!-- Mockup Anonimizado do Dashboard Real -->
+                <!-- Mockup Anonimizado Pix -->
                 <div class="border border-slate-300 rounded-xl overflow-hidden shadow-sm">
                     <div class="bg-slate-800 text-white px-4 py-2.5 flex justify-between items-center text-xs">
                         <span class="font-semibold">📊 Prévia da Interface Gerencial (Reconstrução Anonimizada com Dados Ilustrativos)</span>
                         <span class="text-emerald-400">Tolerância Pix: 4 dias</span>
                     </div>
-                    
                     <div class="p-5 bg-white space-y-5">
                         <div class="border-b border-slate-200 pb-3">
                             <h4 class="text-lg font-bold text-slate-900">Dashboard de Liquidação Pix — [BANCO_PARCEIRO]</h4>
                             <p class="text-xs text-slate-500">Consolidado Operacional • Valores ilustrativos para demonstração de layout</p>
                         </div>
-
-                        <!-- Linha 1: Consolidado -->
                         <div>
                             <p class="text-xs font-bold text-slate-500 uppercase mb-2">Consolidado — Início da Operação</p>
                             <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
@@ -241,15 +242,13 @@ flowchart LR
                                 </div>
                             </div>
                         </div>
-
-                        <!-- Banner de Status API -->
                         <div class="bg-emerald-100 border border-emerald-300 text-emerald-900 text-xs font-medium px-4 py-2.5 rounded text-center">
                             ✅ Sem falhas de API: todo Pix do [CRM_COBRANÇA] pago no [BANCO_PARCEIRO] está com baixa registrada.
                         </div>
                     </div>
                 </div>
 
-                <!-- Snippet de Código -->
+                <!-- Snippet Pix -->
                 <div>
                     <div class="flex justify-between items-center mb-2">
                         <h3 class="font-semibold text-slate-800 text-sm">Lógica Destaque (Apps Script — Regra de Boleto & Travas de Integridade)</h3>
@@ -277,43 +276,219 @@ if (ehDecisaoManual_(statusAnterior)) return preservar(linha);
 if (statusAnterior === STATUS.PAGO && 
     novo.status !== STATUS.PAGO && novo.status !== STATUS.FALHA_API) return preservar(linha);</code></pre>
                 </div>
-
             </div>
         </section>
 
-        <!-- ROADMAP DOS DEMAIS PROJETOS -->
+        <!-- ========================================================= -->
+        <!-- ESTUDO DE CASO 2: BPO COBRANÇA (P.A. FIXA)                -->
+        <!-- ========================================================= -->
+        <section id="estudo-caso-bpo" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="bg-slate-900 text-white px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-xs font-semibold px-2.5 py-0.5 rounded">Auditoria & Governança BPO</span>
+                        <span class="bg-blue-500/20 text-blue-300 border border-blue-500/30 text-xs font-semibold px-2.5 py-0.5 rounded">Fase 1 (1 a 60 dias)</span>
+                    </div>
+                    <h2 class="text-2xl font-bold mt-2">2. Dashboard de Acompanhamento BPO — Cobrança (P.A. Fixa)</h2>
+                </div>
+                <div class="text-right text-xs text-slate-400">
+                    <p>Stack: Apps Script (V8) • Drive API v3 • Sheets • Metabase</p>
+                    <p class="mt-1">Segurança: HMAC-SHA256 • Idempotência • Trilha de Auditoria</p>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-10">
+                <!-- Problema vs Solução -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-rose-50/60 border border-rose-200 rounded-xl p-5">
+                        <h3 class="text-rose-900 font-semibold text-sm uppercase tracking-wide flex items-center gap-2">
+                            <span>⚠️</span> Gargalo Anterior (Antes)
+                        </h3>
+                        <p class="text-slate-700 text-sm mt-2 leading-relaxed">
+                            Na operação terceirizada de cobrança (atrasos de 1 a 60 dias) contratada por Posição de Atendimento (P.A.) fixa, a gestão dependia de consolidações manuais e conferência de ponto em planilhas soltas. Havia três riscos críticos: descobrir tarde desvios no ritmo da meta mensal, pagar horas de P.A. sem validar o cumprimento contratual e manter dados sensíveis de clientes (CNPJ/nome) expostos.
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-5">
+                        <h3 class="text-emerald-900 font-semibold text-sm uppercase tracking-wide flex items-center gap-2">
+                            <span>✅</span> Solução Implementada (Hoje)
+                        </h3>
+                        <p class="text-slate-700 text-sm mt-2 leading-relaxed">
+                            Painel executivo automatizado que cruza metas (Metabase), gerações/pagamentos diários do parceiro e relatórios de login/logout das operadoras. Calcula a meta diária ajustada por déficit, o atingimento ponderado por faixa e o fechamento exato de horas com cálculo automático de abatimento na nota fiscal. Aplica pseudonimização criptográfica (HMAC-SHA256) na entrada dos dados.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Gráfico + Regras -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-xl p-5">
+                        <h3 class="font-semibold text-slate-800 text-sm mb-1">Ganho de Produtividade no Fechamento BPO</h3>
+                        <p class="text-xs text-slate-500 mb-4">Economia estimada de 10 a 15h/mês entre rotina diária e fechamento mensal de P.A.</p>
+                        <div class="h-56">
+                            <canvas id="bpoTimeChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-4">
+                        <h3 class="font-semibold text-slate-800 text-lg">Governança Contratual & Privacidade (LGPD)</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🔐 Pseudonimização HMAC-SHA256</span>
+                                <span class="text-slate-600 text-xs">Converte CNPJ em hash irreversível na leitura, descarta nomes e apaga o arquivo temporário.</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">⏱️ Validador de Horas & Abatimento</span>
+                                <span class="text-slate-600 text-xs">Cruza login/logout vs. P.A.s contratadas e calcula desconto financeiro além da margem.</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">📈 Meta Diária Ajustada por Déficit</span>
+                                <span class="text-slate-600 text-xs">Redistribui automaticamente o saldo não atingido pelos dias úteis restantes (via tabela de feriados).</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🔄 Carga Idempotente & Auditoria</span>
+                                <span class="text-slate-600 text-xs">Assinatura de arquivo impede reprocessamento duplicado e preserva histórico fechado.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diagrama Mermaid BPO -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/50">
+                    <div class="flex justify-between items-center mb-3">
+                        <h3 class="font-semibold text-slate-800 text-base">Arquitetura de Ingestão Segura & Validação BPO</h3>
+                        <span class="text-xs text-slate-500">4 Fontes → Pseudonimização & Cálculo → 5 Entregas</span>
+                    </div>
+                    <div class="overflow-x-auto flex justify-center py-2">
+                        <pre class="mermaid">
+flowchart LR
+    subgraph Fontes ["1. Entradas"]
+        A[("Metabase<br/>(Meta & Realizado)")]
+        B[("Arquivo Parceiro .xlsx<br/>(Drive Automático 11h)")]
+        C[("Relatório Ponto<br/>(Login / Logout)")]
+        D[("Contrato & Feriados<br/>(P.A.s & Margem)")]
+    end
+
+    subgraph Processamento ["2. Motor Apps Script & Drive API"]
+        E["Cópia Temp + Filtro 1-60d<br/>+ Hash HMAC-SHA256 CNPJ"]
+        F["Exclusão Definitiva<br/>do Arquivo Temporário"]
+        G["Cálculo Meta Ajustada &<br/>Validador de Horas P.A."]
+        E --> F --> G
+    end
+
+    subgraph Saidas ["3. Painéis & Governança"]
+        H["Dashboard Executivo<br/>(Atingimento & Ritmo)"]
+        I["Validador Financeiro<br/>(Abatimento na Nota)"]
+        J["Card & Mensagem<br/>(Reporte Diário Time)"]
+        K["LogCarga & Registro<br/>(Trilha de Auditoria)"]
+    end
+
+    B --> E
+    A --> G
+    C --> G
+    D --> G
+    G --> H
+    G --> I
+    G --> J
+    G --> K
+                        </pre>
+                    </div>
+                </div>
+
+                <!-- Mockup Anonimizado BPO -->
+                <div class="border border-slate-300 rounded-xl overflow-hidden shadow-sm">
+                    <div class="bg-slate-800 text-white px-4 py-2.5 flex justify-between items-center text-xs">
+                        <span class="font-semibold">📊 Prévia do Painel BPO & Validador de Horas (Dados Ilustrativos)</span>
+                        <span class="text-indigo-300">Carteira: Atraso 1 a 60 dias</span>
+                    </div>
+                    <div class="p-5 bg-white space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-center">
+                            <div class="border border-slate-200 bg-slate-50 p-3 rounded-lg">
+                                <p class="text-[11px] text-slate-500 font-semibold uppercase">Atingimento Ponderado</p>
+                                <p class="text-xl font-bold text-emerald-700 mt-1">94,2%</p>
+                                <p class="text-[11px] text-slate-500">Ritmo esperado: 95,0%</p>
+                            </div>
+                            <div class="border border-slate-200 bg-slate-50 p-3 rounded-lg">
+                                <p class="text-[11px] text-slate-500 font-semibold uppercase">Meta Ajustada (Próx. Dia)</p>
+                                <p class="text-xl font-bold text-slate-900 mt-1">R$ 42.500,00</p>
+                                <p class="text-[11px] text-slate-500">Inclui déficit acumulado</p>
+                            </div>
+                            <div class="border border-slate-200 bg-slate-50 p-3 rounded-lg">
+                                <p class="text-[11px] text-slate-500 font-semibold uppercase">Horas Entregues vs. P.A.</p>
+                                <p class="text-xl font-bold text-amber-600 mt-1">96,5%</p>
+                                <p class="text-[11px] text-slate-500">1.544h / 1.600h contratadas</p>
+                            </div>
+                            <div class="border border-slate-200 bg-rose-50/70 p-3 rounded-lg">
+                                <p class="text-[11px] text-rose-800 font-semibold uppercase">Abatimento em Nota</p>
+                                <p class="text-xl font-bold text-rose-700 mt-1">R$ 1.820,00</p>
+                                <p class="text-[11px] text-rose-600">Déficit acima da margem</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snippet BPO -->
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-semibold text-slate-800 text-sm">Lógica Destaque (Apps Script — Ingestão Segura, Idempotência & Hash HMAC-SHA256)</h3>
+                        <span class="text-xs bg-slate-200 text-slate-700 px-2 py-0.5 rounded">JavaScript V8 + Drive API</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-4 rounded-xl text-xs overflow-x-auto leading-relaxed"><code>/** Carga diária: lê arquivo do parceiro BPO, pseudonimiza CNPJ e apaga cópia temporária. */
+function atualizarDados(opcoes) {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(30000)) throw new Error('Execução em andamento.');
+  let tempId = null;
+  try {
+    const chave = PropertiesService.getScriptProperties().getProperty('[CHAVE_SECRETA]');
+    const arquivo = acharArquivoDoMes_();
+    if (!arquivo) return 'Nenhum arquivo no mês corrente.';
+
+    // Idempotência: mesmo arquivo + mesma data de modificação = não reprocessa
+    const assinatura = arquivo.getId() + '|' + arquivo.getLastUpdated().getTime();
+    if (!opcoes.forcar && lerAssinatura_() === assinatura) return 'Sem alteração.';
+
+    tempId = converterParaPlanilha_(arquivo);      // Cópia temporária com dado sensível
+    const dados = lerArquivo_(tempId, chave);      // Filtra 1–60 dias + aplica HMAC no CNPJ
+    Drive.Files.remove(tempId);                    // Exclusão definitiva imediata
+    tempId = null;
+
+    aplicarNaPlanilha_(planilhaAtiva_(), dados);   // Atualiza apenas mês corrente
+    gravarAssinatura_(assinatura);
+    registrarLog_(arquivo, dados);
+  } finally {
+    if (tempId) { try { Drive.Files.remove(tempId); } catch (e) {} } // Garante limpeza em caso de erro
+    lock.releaseLock();
+  }
+}
+
+/** Converte CNPJ em identificador irreversível e estável (LGPD). */
+function codigo_(cnpj, chave) {
+  const cnpj14 = ('00000000000000' + String(cnpj).replace(/\D/g, '')).slice(-14);
+  const bytes = Utilities.computeHmacSha256Signature(cnpj14, chave);
+  return 'C' + bytes.map(b => ('0' + (b & 0xff).toString(16)).slice(-2)).join('').substring(0, 10).toUpperCase();
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- ROADMAP DOS DEMAIS PROJETOS                               -->
+        <!-- ========================================================= -->
         <section id="roadmap" class="space-y-6">
             <div>
-                <h2 class="text-2xl font-bold text-slate-900">Ecossistema de Automações (Catálogo Completo)</h2>
-                <p class="text-slate-600 text-sm mt-1">Visão consolidada das soluções construídas para tesouraria, auditoria e ingestão de dados. Novos estudos de caso detalhados são adicionados continuamente.</p>
+                <h2 class="text-2xl font-bold text-slate-900">Ecossistema Completo de Automações (7 Soluções)</h2>
+                <p class="text-slate-600 text-sm mt-1">Visão consolidada das soluções construídas para tesouraria, auditoria de BPO e engenharia de dados. Novos estudos de caso detalhados são adicionados continuamente.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 
-                <!-- Card Projeto 2 -->
-                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex justify-between items-center mb-3">
-                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Auditoria & Fechamento</span>
-                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
-                        </div>
-                        <h3 class="font-bold text-slate-900 text-lg">Gestão Versuo</h3>
-                        <p class="text-slate-600 text-sm mt-2">Validador automatizado de horas trabalhadas, atingimento de metas e conciliação de recebimentos operacionais.</p>
-                    </div>
-                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
-                        Stack: Apps Script • Google Sheets
-                    </div>
-                </div>
-
                 <!-- Card Projeto 3 -->
                 <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="flex justify-between items-center mb-3">
-                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Auditoria & Fechamento</span>
+                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Auditoria BPO Digital</span>
                             <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-lg">Gestão Vectra</h3>
-                        <p class="text-slate-600 text-sm mt-2">Motor de validação de recebimentos, cálculo auditável de comissões e detecção automática de falhas operacionais.</p>
+                        <h3 class="font-bold text-slate-900 text-lg">Gestão BPO — Cobrança Digital (IA)</h3>
+                        <p class="text-slate-600 text-sm mt-2">Motor de validação de recebimentos, cálculo auditável de comissões sobre performance digital e detecção de falhas operacionais.</p>
                     </div>
                     <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
                         Stack: Apps Script • Google Sheets
@@ -327,8 +502,8 @@ if (statusAnterior === STATUS.PAGO &&
                             <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Governança & Qualidade</span>
                             <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
                         </div>
-                        <h3 class="font-bold text-slate-900 text-lg">Monitoria Vectra</h3>
-                        <p class="text-slate-600 text-sm mt-2">Painel e rotina de acompanhamento contínuo de indicadores de qualidade e conformidade operacional.</p>
+                        <h3 class="font-bold text-slate-900 text-lg">Monitoria BPO — Cobrança Digital (IA)</h3>
+                        <p class="text-slate-600 text-sm mt-2">Painel e rotina de acompanhamento contínuo de indicadores de qualidade, SLA e conformidade da régua digital automatizada.</p>
                     </div>
                     <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
                         Stack: Apps Script • Google Sheets
@@ -387,14 +562,14 @@ if (statusAnterior === STATUS.PAGO &&
 
     <!-- Rodapé -->
     <footer class="bg-slate-900 text-slate-400 py-8 mt-16 text-center text-xs">
-        <p>Portfólio Técnico-Executivo • Desenvolvido com Google Apps Script & Integrações API</p>
-        <p class="mt-1">Todos os dados financeiros, nomes de clientes, parceiros e credenciais foram anonimizados em conformidade com a LGPD.</p>
+        <p class="text-slate-300 font-medium">Thayna Brassioli • Portfólio Técnico-Executivo de Automações Financeiras</p>
+        <p class="mt-1">Todos os dados financeiros, nomes de clientes, parceiros de BPO e credenciais foram anonimizados em conformidade com a LGPD.</p>
     </footer>
 
-    <!-- Script do Gráfico (Chart.js) -->
+    <!-- Scripts dos Gráficos (Chart.js) -->
     <script>
-        const ctx = document.getElementById('pixTimeChart').getContext('2d');
-        new Chart(ctx, {
+        // Gráfico 1: Pix
+        new Chart(document.getElementById('pixTimeChart').getContext('2d'), {
             type: 'bar',
             data: {
                 labels: ['Antes (Manual)', 'Hoje (Robô Fase 1)', 'Meta (Fase 2 Auto)'],
@@ -409,18 +584,43 @@ if (statusAnterior === STATUS.PAGO &&
             options: {
                 responsive: true,
                 maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: {
+                    y: { beginAtZero: true, max: 80, grid: { color: '#e2e8f0' } },
+                    x: { grid: { display: false } }
+                }
+            }
+        });
+
+        // Gráfico 2: BPO P.A. Fixa (Fechamento Mensal em Minutos)
+        new Chart(document.getElementById('bpoTimeChart').getContext('2d'), {
+            type: 'bar',
+            data: {
+                labels: ['Consolidação Diária (min)', 'Fechamento Mensal P.A. (min)'],
+                datasets: [
+                    {
+                        label: 'Antes (Manual)',
+                        data: [40, 180],
+                        backgroundColor: '#f43f5e',
+                        borderRadius: 6
+                    },
+                    {
+                        label: 'Hoje (Automatizado)',
+                        data: [5, 15],
+                        backgroundColor: '#6366f1',
+                        borderRadius: 6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
                 plugins: {
-                    legend: { display: false }
+                    legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } }
                 },
                 scales: {
-                    y: {
-                        beginAtZero: true,
-                        max: 80,
-                        grid: { color: '#e2e8f0' }
-                    },
-                    x: {
-                        grid: { display: false }
-                    }
+                    y: { beginAtZero: true, grid: { color: '#e2e8f0' } },
+                    x: { grid: { display: false } }
                 }
             }
         });
