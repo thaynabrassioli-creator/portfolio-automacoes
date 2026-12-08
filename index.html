@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Engenharia Financeira & Automações | Apps Script</title>
+    
+    <!-- Tailwind CSS (Estilização Executiva) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Chart.js (Gráficos de ROI e Tempo) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Mermaid.js (Diagramas de Arquitetura) -->
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true, theme: 'neutral' });
+    </script>
+
+    <!-- Fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        code, pre { font-family: 'Fira Code', monospace; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Navegação Superior -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-emerald-500 text-slate-900 font-bold px-2.5 py-1 rounded text-sm">FIN-OPS</div>
+                <span class="font-semibold text-lg tracking-tight">Portfólio de Automações & Dados</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm text-slate-300">
+                <a href="#visao-geral" class="hover:text-white transition">Visão Geral</a>
+                <a href="#estudo-caso-pix" class="hover:text-white transition">Estudo de Caso: Pix</a>
+                <a href="#roadmap" class="hover:text-white transition">Ecossistema Completo</a>
+            </nav>
+            <span class="text-xs bg-slate-800 border border-slate-700 px-3 py-1 rounded-full text-emerald-400">
+                Dados Anonimizados (Compliance)
+            </span>
+        </div>
+    </header>
+
+    <!-- Hero / Cabeçalho Executivo -->
+    <section id="visao-geral" class="bg-gradient-to-b from-slate-900 to-slate-800 text-white py-14">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <p class="text-emerald-400 font-medium text-sm uppercase tracking-wider mb-2">Engenharia de Processos Financeiros & Cobrança</p>
+                <h1 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">
+                    Eficiência Operacional, Governança e Controle via Automação
+                </h1>
+                <p class="text-slate-300 text-lg leading-relaxed">
+                    Repositório técnico-executivo das soluções desenvolvidas em Google Apps Script, integrações via API (Metabase, Slack, Gmail) e motores de auditoria para redução de falhas operacionais e ganho de escala no financeiro.
+                </p>
+            </div>
+
+            <!-- Cards de KPIs Globais -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-10">
+                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Soluções Mapeadas</p>
+                    <p class="text-3xl font-bold text-white mt-1">7 Sistemas</p>
+                    <p class="text-emerald-400 text-xs mt-2">Tesouraria, Auditoria & Ingestão</p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Redução Rotina Pix (Atual)</p>
+                    <p class="text-3xl font-bold text-emerald-400 mt-1">-46%</p>
+                    <p class="text-slate-300 text-xs mt-2">~10,5h economizadas/mês (Meta: -85%)</p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Custo de Infraestrutura</p>
+                    <p class="text-3xl font-bold text-white mt-1">R$ 0,00</p>
+                    <p class="text-emerald-400 text-xs mt-2">100% nativo Google Workspace + APIs</p>
+                </div>
+                <div class="bg-slate-800/80 border border-slate-700 p-5 rounded-xl">
+                    <p class="text-slate-400 text-xs uppercase font-semibold">Auditoria de Integração</p>
+                    <p class="text-3xl font-bold text-white mt-1">D+0 (Diária)</p>
+                    <p class="text-slate-300 text-xs mt-2">Detecção proativa de falhas de API</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conteúdo Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+        <!-- ESTUDO DE CASO 1: CONCILIAÇÃO PIX -->
+        <section id="estudo-caso-pix" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <!-- Cabeçalho do Projeto -->
+            <div class="bg-slate-900 text-white px-6 py-5 flex flex-wrap justify-between items-center gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold px-2.5 py-0.5 rounded">Tesouraria & Recebíveis</span>
+                        <span class="bg-blue-500/20 text-blue-300 border border-blue-500/30 text-xs font-semibold px-2.5 py-0.5 rounded">Em Produção</span>
+                    </div>
+                    <h2 class="text-2xl font-bold mt-2">1. Auditoria & Conciliação Automatizada Pix</h2>
+                </div>
+                <div class="text-right text-xs text-slate-400">
+                    <p>Stack: Apps Script (V8) • Sheets • Slack Block Kit • Gmail</p>
+                    <p class="mt-1">Governança: LockService • PropertiesService • LGPD</p>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-10">
+                
+                <!-- Problema vs Solução -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-rose-50/60 border border-rose-200 rounded-xl p-5">
+                        <h3 class="text-rose-900 font-semibold text-sm uppercase tracking-wide flex items-center gap-2">
+                            <span>⚠️</span> Gargalo Anterior (Antes)
+                        </h3>
+                        <p class="text-slate-700 text-sm mt-2 leading-relaxed">
+                            Mesmo com integração bancária via API, cada recebimento exigia conferência manual linha a linha (60 a 70 min/dia): localizar crédito no extrato, validar pagador, checar expiração de QR Code e decidir baixa/protesto do boleto original. Falhas silenciosas de baixa na API só eram descobertas tardiamente, além do alto custo fixo + variável de plataforma terceirizada.
+                        </p>
+                    </div>
+                    <div class="bg-emerald-50/60 border border-emerald-200 rounded-xl p-5">
+                        <h3 class="text-emerald-900 font-semibold text-sm uppercase tracking-wide flex items-center gap-2">
+                            <span>✅</span> Solução Implementada (Hoje)
+                        </h3>
+                        <p class="text-slate-700 text-sm mt-2 leading-relaxed">
+                            Motor de regras em Apps Script que cruza o relatório do CRM com o extrato bancário em 3 fases, consolidando pagamentos únicos multi-contrato e aplicando travas de integridade (decisão humana soberana e proteção contra rebaixamento de títulos pagos). Gera alertas imediatos de falha de API para TI e resumo diário no Slack às 16h.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Gráfico de Impacto de Tempo + Regras de Negócio -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-xl p-5">
+                        <h3 class="font-semibold text-slate-800 text-sm mb-1">Evolução do Tempo Operacional (min/dia)</h3>
+                        <p class="text-xs text-slate-500 mb-4">75% do tempo atual (cancelamento de boletos) já está em automação na Fase 2.</p>
+                        <div class="h-56">
+                            <canvas id="pixTimeChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-4">
+                        <h3 class="font-semibold text-slate-800 text-lg">Regras de Negócio & Proteção de Dados</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🔑 Chave Única Anti-Duplicidade</span>
+                                <span class="text-slate-600 text-xs">Contrato + Emissão + Valor em centavos impede duplicação entre execuções.</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🧾 Consolidação Pagamento Único</span>
+                                <span class="text-slate-600 text-xs">Um Pix que quita múltiplos contratos é contabilizado uma única vez no caixa.</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🛡️ Travas de Integridade</span>
+                                <span class="text-slate-600 text-xs">Validação manual do analista é soberana; status "Pago" nunca é rebaixado.</span>
+                            </div>
+                            <div class="p-3.5 border border-slate-200 rounded-lg">
+                                <span class="font-semibold text-slate-900 block">🚨 Auditoria de API (TI)</span>
+                                <span class="text-slate-600 text-xs">Crédito no banco sem baixa no CRM isola o título e dispara alerta vermelho.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diagrama de Arquitetura (Mermaid.js) -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/50">
+                    <div class="flex justify-between items-center mb-3">
+                        <h3 class="font-semibold text-slate-800 text-base">Arquitetura & Fluxo de Dados (Pipeline Diário)</h3>
+                        <span class="text-xs text-slate-500">2 Entradas → Motor 3 Fases → 5 Saídas</span>
+                    </div>
+                    <div class="overflow-x-auto flex justify-center py-2">
+                        <pre class="mermaid">
+flowchart LR
+    subgraph Entradas ["1. Fontes de Dados"]
+        A[("Relatório CRM<br/>(Base_Pix_Dia)")]
+        B[("Extrato Bancário<br/>(QR Code Pix)")]
+    end
+
+    subgraph Motor ["2. Motor Apps Script (V8)"]
+        C["Normalização & Limpeza<br/>(Datas + Pagamento Único)"]
+        D["Cruzamento em 3 Fases<br/>(Valor + Janela 4d + Pagador)"]
+        E["Classificação & Travas<br/>(Decisão Manual Soberana)"]
+        C --> D --> E
+    end
+
+    subgraph Saidas ["3. Entregas & Governança"]
+        F["Abas Operacionais<br/>(Repasse / Quebra / Aberto)"]
+        G["Alerta TI<br/>(Falhas de API)"]
+        H["Dashboard Executivo<br/>(KPIs Consolidados)"]
+        I["Notificações<br/>(Slack 16h + E-mail)"]
+    end
+
+    A --> C
+    B --> C
+    E --> F
+    E --> G
+    E --> H
+    E --> I
+                        </pre>
+                    </div>
+                </div>
+
+                <!-- Mockup Anonimizado do Dashboard Real -->
+                <div class="border border-slate-300 rounded-xl overflow-hidden shadow-sm">
+                    <div class="bg-slate-800 text-white px-4 py-2.5 flex justify-between items-center text-xs">
+                        <span class="font-semibold">📊 Prévia da Interface Gerencial (Reconstrução Anonimizada com Dados Ilustrativos)</span>
+                        <span class="text-emerald-400">Tolerância Pix: 4 dias</span>
+                    </div>
+                    
+                    <div class="p-5 bg-white space-y-5">
+                        <div class="border-b border-slate-200 pb-3">
+                            <h4 class="text-lg font-bold text-slate-900">Dashboard de Liquidação Pix — [BANCO_PARCEIRO]</h4>
+                            <p class="text-xs text-slate-500">Consolidado Operacional • Valores ilustrativos para demonstração de layout</p>
+                        </div>
+
+                        <!-- Linha 1: Consolidado -->
+                        <div>
+                            <p class="text-xs font-bold text-slate-500 uppercase mb-2">Consolidado — Início da Operação</p>
+                            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 text-center">
+                                <div class="border-t-4 border-slate-700 bg-slate-50 p-3 rounded">
+                                    <p class="text-[11px] text-slate-500 font-semibold">TOTAL EMITIDO</p>
+                                    <p class="text-base sm:text-lg font-bold text-slate-900 mt-1">R$ 850.000,00</p>
+                                    <p class="text-[11px] text-slate-500">200 Pix emitidos</p>
+                                </div>
+                                <div class="border-t-4 border-emerald-500 bg-slate-50 p-3 rounded">
+                                    <p class="text-[11px] text-slate-500 font-semibold">PAGO</p>
+                                    <p class="text-base sm:text-lg font-bold text-emerald-700 mt-1">R$ 816.000,00</p>
+                                    <p class="text-[11px] text-slate-500">168 Pix pagos</p>
+                                </div>
+                                <div class="border-t-4 border-rose-500 bg-slate-50 p-3 rounded">
+                                    <p class="text-[11px] text-slate-500 font-semibold">TAXA LIQUIDAÇÃO</p>
+                                    <p class="text-base sm:text-lg font-bold text-slate-900 mt-1">96,0%</p>
+                                    <p class="text-[11px] text-slate-500">Em qtd: 84,0%</p>
+                                </div>
+                                <div class="border-t-4 border-slate-300 bg-slate-50 p-3 rounded">
+                                    <p class="text-[11px] text-slate-500 font-semibold">EM ABERTO (PRAZO)</p>
+                                    <p class="text-base sm:text-lg font-bold text-slate-700 mt-1">R$ 0,00</p>
+                                    <p class="text-[11px] text-slate-500">0 aguardando</p>
+                                </div>
+                                <div class="border-t-4 border-amber-500 bg-slate-50 p-3 rounded col-span-2 sm:col-span-1">
+                                    <p class="text-[11px] text-slate-500 font-semibold">QUEBRA DE ACORDO</p>
+                                    <p class="text-base sm:text-lg font-bold text-amber-700 mt-1">R$ 34.000,00</p>
+                                    <p class="text-[11px] text-slate-500">32 QR expirados</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Banner de Status API -->
+                        <div class="bg-emerald-100 border border-emerald-300 text-emerald-900 text-xs font-medium px-4 py-2.5 rounded text-center">
+                            ✅ Sem falhas de API: todo Pix do [CRM_COBRANÇA] pago no [BANCO_PARCEIRO] está com baixa registrada.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Snippet de Código -->
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <h3 class="font-semibold text-slate-800 text-sm">Lógica Destaque (Apps Script — Regra de Boleto & Travas de Integridade)</h3>
+                        <span class="text-xs bg-slate-200 text-slate-700 px-2 py-0.5 rounded">JavaScript V8</span>
+                    </div>
+                    <pre class="bg-slate-900 text-slate-100 p-4 rounded-xl text-xs overflow-x-auto leading-relaxed"><code>// Decide ação sobre o boleto original após confirmação do Pix (Atraso = Pagamento - Vencimento)
+function classificarAcao_(titulo) {
+  var ref = titulo.pagamento || titulo.creditoData;
+  if (!ref || !titulo.vencs.length) return { acao: '' };
+  
+  var vencs = titulo.vencs.slice().sort();
+  var atrasoMax = diasEntre_(vencs[0], ref);               // Parcela mais antiga
+  var atrasoMin = diasEntre_(vencs[vencs.length - 1], ref); // Parcela mais nova
+  var LIMITE = CFG.DIAS_PROTESTO;                          // Parâmetro de negócio (ex: 14 dias)
+
+  var acao = atrasoMin > LIMITE ? ACAO.PROTESTADO          // Todas passaram do limite
+           : atrasoMax > LIMITE ? ACAO.MISTO               // Parcelas mistas: revisão humana
+           : ACAO.CANCELAR;                                // No prazo: cancelar boleto original
+  return { dias: atrasoMax, acao: acao };
+}
+
+// Travas de integridade na atualização diária:
+// 1) Decisão manual do analista é soberana; 2) Título Pago nunca é rebaixado (exceto alerta de API)
+if (ehDecisaoManual_(statusAnterior)) return preservar(linha);
+if (statusAnterior === STATUS.PAGO && 
+    novo.status !== STATUS.PAGO && novo.status !== STATUS.FALHA_API) return preservar(linha);</code></pre>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ROADMAP DOS DEMAIS PROJETOS -->
+        <section id="roadmap" class="space-y-6">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900">Ecossistema de Automações (Catálogo Completo)</h2>
+                <p class="text-slate-600 text-sm mt-1">Visão consolidada das soluções construídas para tesouraria, auditoria e ingestão de dados. Novos estudos de caso detalhados são adicionados continuamente.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card Projeto 2 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Auditoria & Fechamento</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Gestão Versuo</h3>
+                        <p class="text-slate-600 text-sm mt-2">Validador automatizado de horas trabalhadas, atingimento de metas e conciliação de recebimentos operacionais.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • Google Sheets
+                    </div>
+                </div>
+
+                <!-- Card Projeto 3 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Auditoria & Fechamento</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Gestão Vectra</h3>
+                        <p class="text-slate-600 text-sm mt-2">Motor de validação de recebimentos, cálculo auditável de comissões e detecção automática de falhas operacionais.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • Google Sheets
+                    </div>
+                </div>
+
+                <!-- Card Projeto 4 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded">Governança & Qualidade</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Monitoria Vectra</h3>
+                        <p class="text-slate-600 text-sm mt-2">Painel e rotina de acompanhamento contínuo de indicadores de qualidade e conformidade operacional.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • Google Sheets
+                    </div>
+                </div>
+
+                <!-- Card Projeto 5 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded">Cobrança & Risco</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Maiores Valores & Alerta de Atrasos</h3>
+                        <p class="text-slate-600 text-sm mt-2">Monitoramento proativo da curva ABC de inadimplência com disparos automáticos de alerta via Slack Bot e E-mail.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • Slack API • Gmail
+                    </div>
+                </div>
+
+                <!-- Card Projeto 6 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-cyan-700 bg-cyan-50 px-2.5 py-0.5 rounded">Engenharia de Dados</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Extrator Automático E-mail & PDF</h3>
+                        <p class="text-slate-600 text-sm mt-2">Varredura agendada de caixa de entrada, arquivamento organizado de PDFs no Drive e parser de dados para Google Sheets.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • Gmail • Google Drive
+                    </div>
+                </div>
+
+                <!-- Card Projeto 7 -->
+                <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="text-xs font-semibold text-cyan-700 bg-cyan-50 px-2.5 py-0.5 rounded">Engenharia de Dados</span>
+                            <span class="text-xs text-amber-600 font-medium">Em Documentação</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Conector Base Externa (Metabase)</h3>
+                        <p class="text-slate-600 text-sm mt-2">Integração automatizada via API do Metabase para ingestão e atualização confiável de bases analíticas sem extração manual.</p>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500">
+                        Stack: Apps Script • API Metabase • Sheets
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-900 text-slate-400 py-8 mt-16 text-center text-xs">
+        <p>Portfólio Técnico-Executivo • Desenvolvido com Google Apps Script & Integrações API</p>
+        <p class="mt-1">Todos os dados financeiros, nomes de clientes, parceiros e credenciais foram anonimizados em conformidade com a LGPD.</p>
+    </footer>
+
+    <!-- Script do Gráfico (Chart.js) -->
+    <script>
+        const ctx = document.getElementById('pixTimeChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Antes (Manual)', 'Hoje (Robô Fase 1)', 'Meta (Fase 2 Auto)'],
+                datasets: [{
+                    label: 'Minutos por Dia',
+                    data: [65, 35, 8],
+                    backgroundColor: ['#f43f5e', '#10b981', '#3b82f6'],
+                    borderRadius: 6,
+                    barThickness: 42
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 80,
+                        grid: { color: '#e2e8f0' }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
